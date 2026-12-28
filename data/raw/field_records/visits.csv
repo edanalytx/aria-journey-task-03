@@ -1,0 +1,1900 @@
+plot_id,season,village,seed_type,watered,fertiliser,area
+F00001,2023,Belgaon,Improved,N,49 kg,0.525 acre
+F00002,2023,Dhanpur,Local,N,72 kg,1.2 acre
+F00003,2023,Garhpada,Improved,Y,62 kg,29 guntha
+F00004,2023,Dhanpur,Local,N,91 kg,114 guntha
+F00005,2023,MADHUPUR,Local,N,42 kg,56 guntha
+F00006,2023,Sonepur,Local,Y,77 kg,60 guntha
+F00007,2023,Jamunali,Improved,N,41 kg,1.05 acre
+F00008,2023,Dhanpur,Improved,Y,44 kg,0.575 acre
+F00009,2023, Garhpada,Improved,Y,74 kg,74 guntha
+F00010,2023,Amrapur,Local,Y,68 kg,1.375 acre
+F00011,2023,Sonepur,Local,Y,49 kg,31 guntha
+F00012,2023,Belgaon,Local,Y,65 kg,87 guntha
+F00013,2023,Chandpur,Local,Y,67 kg,118 guntha
+F00014,2023,Amrapur,Improved,N,58 kg,1.675 acre
+F00015,2023,amrapur,Improved,N,96 kg,41 guntha
+F00016,2023, Dhanpur,Improved,Y,77 kg,3.675 acre
+F00017,2023,BELGAON,Local,Y,64 kg,1.675 acre
+F00018,2023,Sonepur,Local,N,38 kg,111 guntha
+F00019,2023, Garhpada,Improved,N,85 kg,1.5 acre
+F00020,2023,Lakhanpur,Improved,Y,55 kg,45 guntha
+F00021,2023,Sonepur,Improved,Y,82 kg,1.75 acre
+F00022,2023, Sonepur,Improved,N,66 kg,138 guntha
+F00023,2023,Uttarpada,Local,N,83 kg,142 guntha
+F00024,2023, Uttarpada,Local,Y,40 kg,160 guntha
+F00025,2023,LAKHANPUR,Local,Y,63 kg,1.425 acre
+F00026,2023,Lakhanpur,Improved,Y,84 kg,1.825 acre
+F00027,2023, Lakhanpur,Improved,Y,48 kg,1.875 acre
+F00028,2023,AMRAPUR,Local,Y,45 kg,75 guntha
+F00029,2023, Uttarpada,Local,Y,15 kg,4.05 acre
+F00030,2023,PALASA,Local,Y,69 kg,123 guntha
+F00031,2023,Lakhanpur,Improved,N,83 kg,0.875 acre
+F00032,2023,garhpada,Improved,Y,96 kg,160 guntha
+F00033,2023,Harishpur,Improved,N,96 kg,38 guntha
+F00034,2023, Tarapur,Local,N,105 kg,28 guntha
+F00035,2023, Amrapur,Improved,N,105 kg,0.4 acre
+F00036,2023,Kalyanpur,Improved,Y,22 kg,3.475 acre
+F00037,2023,GARHPADA,Improved,Y,11 kg,158 guntha
+F00038,2023,sonepur,Improved,N,59 kg,115 guntha
+F00039,2023,Belgaon,Local,Y,65 kg,1.5 acre
+F00040,2023,NUAGAON,Improved,N,96 kg,1.8 acre
+F00041,2023,MADHUPUR,Improved,N,35 kg,74 guntha
+F00042,2023, Tarapur,Local,N,70 kg,3.75 acre
+F00043,2023,GARHPADA,Improved,Y,109 kg,1.25 acre
+F00044,2023,dhanpur,Improved,N,72 kg,2.325 acre
+F00045,2023,UTTARPADA,Improved,Y,101 kg,3.225 acre
+F00046,2023,Dhanpur,Improved,N,44 kg,1.5 acre
+F00047,2023,nuagaon,Improved,Y,46 kg,
+F00048,2023,Garhpada,Improved,Y,51 kg,2.225 acre
+F00049,2023, Palasa,Improved,N,48 kg,154 guntha
+F00050,2023,TARAPUR,Local,N,30 kg,93 guntha
+F00051,2023,Belgaon,Improved,Y,46 kg,1.025 acre
+F00052,2023,Chandpur,Improved,N,59 kg,41 guntha
+F00053,2023,Harishpur,Local,N,38 kg,4.375 acre
+F00054,2023, Kalyanpur,Local,N,94 kg,140 guntha
+F00055,2023, Palasa,Improved,Y,47 kg,1.475 acre
+F00056,2023,Belgaon,Local,Y,49 kg,38 guntha
+F00057,2023,Palasa,Local,N,105 kg,61 guntha
+F00058,2023,nuagaon,Improved,Y,71 kg,3.425 acre
+F00059,2023,uttarpada,Improved,Y,26 kg,2.675 acre
+F00060,2023, Chandpur,Local,N,60 kg,0.75 acre
+F00061,2023,TARAPUR,Local,Y,67 kg,64 guntha
+F00062,2023,GARHPADA,Local,N,66 kg,0.6 acre
+F00063,2023, Amrapur,Local,N,48 kg,54 guntha
+F00064,2023,Jamunali,Local,N,100 kg,34 guntha
+F00065,2023,Madhupur,Improved,Y,26 kg,112 guntha
+F00066,2023, Harishpur,Improved,N,26 kg,66 guntha
+F00067,2023,Chandpur,Improved,Y,81 kg,143 guntha
+F00068,2023,Nuagaon,Local,Y,35 kg,66 guntha
+F00068,2023,NUAGAON,Local,Y,35 kg,1.65 acre
+F00069,2023,Jamunali,Improved,Y,94 kg,74 guntha
+F00070,2023,TARAPUR,Improved,Y,54 kg,1.95 acre
+F00071,2023,Garhpada,Improved,N,45 kg,3.55 acre
+F00072,2023,madhupur,Local,Y,38 kg,0.55 acre
+F00073,2023, Palasa,Improved,Y,100 kg,61 guntha
+F00074,2023,palasa,Improved,Y,66 kg,2.3 acre
+F00075,2023,Sonepur,Improved,Y,80 kg,0.75 acre
+F00076,2023, Chandpur,Local,Y,84 kg,2.325 acre
+F00077,2023,RAMPUR,Improved,Y,64 kg,55 guntha
+F00077,2023,Rampur,Improved,Y,64 kg,55 guntha
+F00078,2023,RAMPUR,Improved,Y,110 kg,1.325 acre
+F00079,2023,Tarapur,Improved,Y,67 kg,61 guntha
+F00080,2023,Jamunali,Improved,N,48 kg,72 guntha
+F00081,2023, Harishpur,Local,N,94 kg,1.4 acre
+F00082,2023,Dhanpur,Improved,Y,52 kg,23 guntha
+F00083,2023, Dhanpur,Improved,Y,44 kg,50 guntha
+F00084,2023, Chandpur,Improved,Y,47 kg,27 guntha
+F00085,2023,DHANPUR,Local,Y,85 kg,3.4 acre
+F00085,2023,dhanpur,Local,Y,85 kg,3.4 acre
+F00086,2023, Madhupur,Improved,Y,76 kg,23 guntha
+F00087,2023,Amrapur,Local,Y,63 kg,25 guntha
+F00088,2023,Rampur,Local,N,0 kg,2.425 acre
+F00088,2023, Rampur,Local,N,0 kg,2.425 acre
+F00089,2023,SONEPUR,Improved,N,53 kg,4.25 acre
+F00090,2023,Dhanpur,Improved,N,90 kg,20 guntha
+F00091,2023,SONEPUR,Improved,Y,69 kg,0.9 acre
+F00092,2023,Sonepur,Local,Y,62 kg,0.65 acre
+F00093,2023,MADHUPUR,Improved,N,38 kg,130 guntha
+F00094,2023,Harishpur,Local,N,70 kg,2 acre
+F00095,2023,Rampur,Improved,Y,57 kg,176 guntha
+F00096,2023,NUAGAON,Local,Y,34 kg,111 guntha
+F00097,2023,Kalyanpur,Local,Y,73 kg,105 guntha
+F00098,2023,Tarapur,Local,Y,48 kg,4.325 acre
+F00099,2023,NUAGAON,Local,Y,56 kg,155 guntha
+F00100,2023,DHANPUR,Local,N,34 kg,57 guntha
+F00101,2023,Amrapur,Improved,Y,12 kg,91 guntha
+F00102,2023,MADHUPUR,Local,N,40 kg,61 guntha
+F00103,2023,Palasa,Improved,Y,72 kg,1.7 acre
+F00104,2023,Amrapur,Local,Y,65 kg,138 guntha
+F00105,2023,Chandpur,Local,Y,68 kg,1.05 acre
+F00106,2023, Harishpur,Local,N,59 kg,1.975 acre
+F00107,2023,Jamunali,Improved,N,54 kg,0.85 acre
+F00108,2023, Jamunali,Improved,N,53 kg,154 guntha
+F00109,2023,CHANDPUR,Improved,N,30 kg,51 guntha
+F00110,2023, Nuagaon,Improved,Y,19 kg,1.125 acre
+F00111,2023,Chandpur,Improved,Y,95 kg,46 guntha
+F00112,2023,Sonepur,Local,Y,66 kg,162 guntha
+F00113,2023, Palasa,Improved,Y,74 kg,3.525 acre
+F00114,2023,KALYANPUR,Local,Y,45 kg,43 guntha
+F00115,2023,nuagaon,Improved,Y,44 kg,1.15 acre
+F00116,2023,Uttarpada,Local,Y,72 kg,1.5 acre
+F00117,2023,Sonepur,Improved,N,68 kg,179 guntha
+F00118,2023, Jamunali,Improved,Y,63 kg,1.675 acre
+F00119,2023, Garhpada,Local,Y,39 kg,160 guntha
+F00120,2023,Madhupur,Improved,N,45 kg,0.9 acre
+F00121,2023,Dhanpur,Local,N,55 kg,4.45 acre
+F00122,2023,CHANDPUR,Improved,Y,90 kg,3.25 acre
+F00123,2023, Madhupur,Improved,N,47 kg,3.2 acre
+F00124,2023,RAMPUR,Local,N,61 kg,0.65 acre
+F00125,2023, Madhupur,Local,N,101 kg,1.475 acre
+F00126,2023,RAMPUR,Local,N,69 kg,154 guntha
+F00127,2023, Rampur,Improved,N,41 kg,1.65 acre
+F00128,2023,belgaon,Improved,Y,70 kg,2.025 acre
+F00129,2023,DHANPUR,Improved,Y,33 kg,76 guntha
+F00130,2023,nuagaon,Local,Y,30 kg,0.925 acre
+F00131,2023, Jamunali,Improved,Y,91 kg,0.45 acre
+F00132,2023,Lakhanpur,Local,N,40 kg,3.3 acre
+F00133,2023,Tarapur,Local,N,19 kg,57 guntha
+F00134,2023,Madhupur,Improved,Y,90 kg,18 guntha
+F00135,2023,Uttarpada,Improved,Y,51 kg,1.45 acre
+F00136,2023,Palasa,Improved,N,77 kg,1.275 acre
+F00137,2023,uttarpada,Local,N,53 kg,169 guntha
+F00138,2023,Harishpur,Improved,Y,69 kg,2.2 acre
+F00139,2023,belgaon,Improved,Y,45 kg,53 guntha
+F00140,2023,Palasa,Local,N,80 kg,136 guntha
+F00141,2023, Nuagaon,Improved,Y,44 kg,1.275 acre
+F00142,2023,DHANPUR,Local,N,96 kg,4.075 acre
+F00143,2023,RAMPUR,Local,Y,51 kg,49 guntha
+F00144,2023, Madhupur,Local,Y,76 kg,0.9 acre
+F00145,2023,Kalyanpur,Local,N,36 kg,1.45 acre
+F00146,2023,Dhanpur,Improved,N,56 kg,4.4 acre
+F00147,2023,Dhanpur,Local,Y,81 kg,28 guntha
+F00148,2023,kalyanpur,Improved,N,99 kg,87 guntha
+F00149,2023,Kalyanpur,Improved,Y,66 kg,0.775 acre
+F00150,2023,MADHUPUR,Local,N,28 kg,2.225 acre
+F00151,2023,Harishpur,Local,Y,51 kg,1.2 acre
+F00152,2023,chandpur,Improved,N,49 kg,159 guntha
+F00153,2023,Uttarpada,Improved,Y,46 kg,28 guntha
+F00154,2023, Garhpada,Improved,N,59 kg,2.85 acre
+F00155,2023, Amrapur,Local,N,22 kg,63 guntha
+F00156,2023,Lakhanpur,Local,N,67 kg,0.575 acre
+F00157,2023,DHANPUR,Improved,Y,26 kg,68 guntha
+F00158,2023,Palasa,Improved,N,74 kg,2.45 acre
+F00159,2023,Garhpada,Local,Y,85 kg,59 guntha
+F00160,2023, Harishpur,Local,Y,77 kg,3.95 acre
+F00161,2023,Palasa,Improved,Y,98 kg,0.925 acre
+F00162,2023,PALASA,Local,N,26 kg,1.65 acre
+F00163,2023,Kalyanpur,Local,Y,78 kg,1.85 acre
+F00164,2023,NUAGAON,Local,N,76 kg,1.05 acre
+F00165,2023,Sonepur,Improved,N,31 kg,2.1 acre
+F00166,2023,Lakhanpur,Improved,Y,69 kg,0.7 acre
+F00167,2023,Madhupur,Local,Y,121 kg,75 guntha
+F00168,2023, Tarapur,Local,Y,47 kg,1.975 acre
+F00168,2023,Tarapur,Local,Y,47 kg,1.975 acre
+F00169,2023,Nuagaon,Improved,Y,90 kg,85 guntha
+F00170,2023,nuagaon,Improved,N,83 kg,128 guntha
+F00171,2023, Dhanpur,Local,N,45 kg,4.05 acre
+F00172,2023,GARHPADA,Local,Y,78 kg,127 guntha
+F00173,2023,Tarapur,Improved,N,47 kg,43 guntha
+F00174,2023,AMRAPUR,Improved,N,30 kg,3.825 acre
+F00175,2023,belgaon,Improved,Y,85 kg,1.875 acre
+F00176,2023,Dhanpur,Improved,Y,51 kg,1.925 acre
+F00177,2023, Sonepur,Improved,N,79 kg,70 guntha
+F00178,2023,MADHUPUR,Local,Y,43 kg,3.525 acre
+F00179,2023,Madhupur,Improved,Y,67 kg,47 guntha
+F00180,2023,Palasa,Improved,N,65 kg,66 guntha
+F00181,2023, Jamunali,Local,N,25 kg,4.325 acre
+F00182,2023,Garhpada,Improved,N,0 kg,52 guntha
+F00183,2023,garhpada,Improved,Y,66 kg,1.075 acre
+F00184,2023,Sonepur,Improved,Y,50 kg,79 guntha
+F00185,2023,Lakhanpur,Local,N,81 kg,45 guntha
+F00186,2023, Kalyanpur,Local,Y,68 kg,71 guntha
+F00187,2023,Dhanpur,Local,N,52 kg,0.475 acre
+F00188,2023,Kalyanpur,Improved,N,46 kg,115 guntha
+F00189,2023,Tarapur,Improved,Y,34 kg,46 guntha
+F00190,2023,Palasa,Local,N,98 kg,1.475 acre
+F00191,2023,belgaon,Improved,N,89 kg,2.45 acre
+F00192,2023,Sonepur,Improved,Y,47 kg,1.55 acre
+F00193,2023,chandpur,Local,N,27 kg,68 guntha
+F00194,2023,Sonepur,Improved,N,96 kg,1.3 acre
+F00195,2023,CHANDPUR,Local,Y,72 kg,1.825 acre
+F00196,2023,Madhupur,Improved,N,70 kg,3.8 acre
+F00197,2023, Chandpur,Improved,N,57 kg,2.025 acre
+F00198,2023,Chandpur,Local,Y,28 kg,1.075 acre
+F00198,2023, Chandpur,Local,Y,28 kg,1.075 acre
+F00199,2023,Amrapur,Improved,Y,87 kg,2.425 acre
+F00200,2023,amrapur,Improved,Y,37 kg,64 guntha
+F00201,2023,SONEPUR,Local,Y,29 kg,149 guntha
+F00202,2023,uttarpada,Improved,N,73 kg,3.55 acre
+F00203,2023,sonepur,Improved,Y,76 kg,1.575 acre
+F00204,2023,Madhupur,Local,N,61 kg,0.775 acre
+F00205,2023,RAMPUR,Improved,Y,59 kg,0.675 acre
+F00206,2023,Jamunali,Improved,Y,80 kg,71 guntha
+F00207,2023,sonepur,Local,N,63 kg,1.275 acre
+F00208,2023,LAKHANPUR,Improved,Y,110 kg,1.175 acre
+F00209,2023,GARHPADA,Improved,N,78 kg,4.5 acre
+F00210,2023,Sonepur,Improved,N,41 kg,137 guntha
+F00211,2023,MADHUPUR,Improved,N,58 kg,1.55 acre
+F00212,2023,Nuagaon,Local,Y,55 kg,4.275 acre
+F00213,2023,LAKHANPUR,Local,N,86 kg,145 guntha
+F00214,2023,belgaon,Improved,N,99 kg,164 guntha
+F00215,2023,SONEPUR,Local,N,36 kg,106 guntha
+F00216,2023,Lakhanpur,Local,N,46 kg,1.775 acre
+F00217,2023,dhanpur,Local,N,52 kg,26 guntha
+F00218,2023,NUAGAON,Improved,N,48 kg,3.925 acre
+F00219,2023,Chandpur,Improved,Y,72 kg,1.05 acre
+F00220,2023,Belgaon,Improved,N,71 kg,96 guntha
+F00221,2023,chandpur,Improved,Y,76 kg,31 guntha
+F00222,2023,Chandpur,Improved,N,64 kg,134 guntha
+F00223,2023,harishpur,Improved,N,61 kg,43 guntha
+F00224,2023,TARAPUR,Local,N,74 kg,66 guntha
+F00225,2023,GARHPADA,Local,N,53 kg,162 guntha
+F00226,2023,LAKHANPUR,Improved,Y,67 kg,22 guntha
+F00227,2023,Madhupur,Improved,Y,35 kg,21 guntha
+F00228,2023,Tarapur,Improved,N,67 kg,3.8 acre
+F00229,2023,Chandpur,Improved,N,93 kg,1.075 acre
+F00229,2023,chandpur,Improved,N,93 kg,43 guntha
+F00230,2023,Tarapur,Improved,Y,76 kg,1.25 acre
+F00231,2023,DHANPUR,Improved,Y,18 kg,3.9 acre
+F00232,2023,DHANPUR,Local,N,75 kg,3.6 acre
+F00233,2023,TARAPUR,Local,Y,71 kg,70 guntha
+F00234,2023,UTTARPADA,Improved,N,94 kg,121 guntha
+F00235,2023,Jamunali,Improved,N,86 kg,1.9 acre
+F00236,2023, Garhpada,Local,Y,51 kg,1.075 acre
+F00237,2023,kalyanpur,Improved,Y,34 kg,2.625 acre
+F00238,2023, Kalyanpur,Improved,Y,83 kg,65 guntha
+F00239,2023, Garhpada,Improved,N,70 kg,180 guntha
+F00240,2023,sonepur,Improved,N,23 kg,63 guntha
+F00241,2023,HARISHPUR,Local,N,84 kg,4.1 acre
+F00242,2023,jamunali,Improved,Y,60 kg,0.75 acre
+F00243,2023,Harishpur,Improved,N,87 kg,138 guntha
+F00244,2023,Tarapur,Local,Y,80 kg,1.55 acre
+F00245,2023,Tarapur,Improved,Y,49 kg,102 guntha
+F00246,2023, Dhanpur,Local,N,41 kg,2.65 acre
+F00247,2023,tarapur,Improved,N,92 kg,1.125 acre
+F00248,2023,kalyanpur,Local,N,24 kg,65 guntha
+F00249,2023,Kalyanpur,Improved,Y,64 kg,4.1 acre
+F00250,2023,Amrapur,Improved,Y,85 kg,64 guntha
+F00251,2023,Belgaon,Local,Y,56 kg,1.3 acre
+F00252,2023,Nuagaon,Improved,N,45 kg,49 guntha
+F00253,2023,Dhanpur,Improved,N,69 kg,1.775 acre
+F00254,2023,uttarpada,Improved,Y,64 kg,34 guntha
+F00254,2023, Uttarpada,Improved,Y,64 kg,34 guntha
+F00255,2023,lakhanpur,Improved,Y,64 kg,4.425 acre
+F00256,2023, Lakhanpur,Improved,Y,68 kg,4.3 acre
+F00257,2023, Garhpada,Local,Y,106 kg,97 guntha
+F00258,2023,Nuagaon,Local,N,86 kg,2.6 acre
+F00259,2023,PALASA,Local,N,59 kg,61 guntha
+F00260,2023,Nuagaon,Improved,N,40 kg,68 guntha
+F00261,2023,Garhpada,Improved,Y,42 kg,1.475 acre
+F00262,2023,Kalyanpur,Improved,N,71 kg,0.525 acre
+F00263,2023, Garhpada,Improved,N,37 kg,1.25 acre
+F00264,2023,UTTARPADA,Local,Y,48 kg,134 guntha
+F00265,2023,madhupur,Improved,Y,56 kg,40 guntha
+F00266,2023,Madhupur,Improved,N,59 kg,63 guntha
+F00267,2023, Tarapur,Improved,N,37 kg,37 guntha
+F00268,2023,Harishpur,Improved,N,43 kg,2.825 acre
+F00269,2023, Tarapur,Improved,Y,37 kg,97 guntha
+F00270,2023,DHANPUR,Improved,N,52 kg,118 guntha
+F00271,2023,Sonepur,Improved,N,38 kg,3.725 acre
+F00272,2023,NUAGAON,Local,N,50 kg,0.875 acre
+F00273,2023,Dhanpur,Improved,N,89 kg,4.025 acre
+F00274,2023,PALASA,Improved,N,14 kg,76 guntha
+F00275,2023, Amrapur,Improved,N,31 kg,126 guntha
+F00276,2023,Kalyanpur,Improved,N,99 kg,26 guntha
+F00277,2023,Tarapur,Improved,Y,81 kg,67 guntha
+F00278,2023,Harishpur,Improved,N,101 kg,57 guntha
+F00279,2023,Belgaon,Improved,N,44 kg,90 guntha
+F00280,2023,Sonepur,Local,Y,105 kg,2.75 acre
+F00281,2023, Palasa,Improved,N,18 kg,58 guntha
+F00282,2023,PALASA,Improved,N,64 kg,149 guntha
+F00283,2023,Madhupur,Local,N,90 kg,2.175 acre
+F00284,2023,Nuagaon,Local,N,123 kg,38 guntha
+F00285,2023,Nuagaon,Improved,N,53 kg,157 guntha
+F00286,2023,Jamunali,Improved,Y,66 kg,56 guntha
+F00287,2023,Tarapur,Improved,Y,84 kg,66 guntha
+F00288,2023,Jamunali,Improved,N,78 kg,101 guntha
+F00289,2023,nuagaon,Improved,N,18 kg,148 guntha
+F00290,2023,UTTARPADA,Improved,Y,83 kg,72 guntha
+F00291,2023,Uttarpada,Local,N,82 kg,170 guntha
+F00292,2023,Jamunali,Improved,N,62 kg,56 guntha
+F00293,2023, Lakhanpur,Improved,Y,89 kg,1.825 acre
+F00294,2023,Dhanpur,Local,Y,53 kg,67 guntha
+F00295,2023,AMRAPUR,Improved,N,61 kg,126 guntha
+F00296,2023,Jamunali,Improved,Y,56 kg,166 guntha
+F00297,2023,nuagaon,Improved,N,88 kg,3.7 acre
+F00298,2023,Dhanpur,Improved,Y,73 kg,72 guntha
+F00298,2023,DHANPUR,Improved,Y,73 kg,1.8 acre
+F00299,2023,garhpada,Improved,Y,25 kg,1.6 acre
+F00300,2023,Tarapur,Local,N,98 kg,1.4 acre
+F00300,2023,TARAPUR,Local,N,98 kg,1.4 acre
+F00301,2023,kalyanpur,Local,Y,63 kg,49 guntha
+F00302,2023, Rampur,Local,Y,17 kg,1.875 acre
+F00303,2023,uttarpada,Improved,Y,61 kg,0.525 acre
+F00304,2023, Garhpada,Local,Y,46 kg,1 acre
+F00305,2023,Uttarpada,Local,N,79 kg,3.9 acre
+F00306,2023,uttarpada,Improved,N,81 kg,28 guntha
+F00307,2023,dhanpur,Improved,Y,105 kg,49 guntha
+F00308,2023,palasa,Local,N,54 kg,1.05 acre
+F00309,2023, Amrapur,Improved,Y,9 kg,0.925 acre
+F00310,2023,UTTARPADA,Local,N,0 kg,22 guntha
+F00311,2023,Tarapur,Local,Y,114 kg,65 guntha
+F00312,2023,Belgaon,Local,N,119 kg,1.725 acre
+F00313,2023,Dhanpur,Improved,Y,66 kg,3.875 acre
+F00314,2023, Amrapur,Local,N,4 kg,93 guntha
+F00315,2023,Madhupur,Local,N,75 kg,36 guntha
+F00316,2023,garhpada,Improved,N,53 kg,0.5 acre
+F00317,2023,garhpada,Improved,N,72 kg,95 guntha
+F00318,2023, Nuagaon,Improved,Y,26 kg,16 guntha
+F00319,2023,BELGAON,Local,Y,39 kg,1.95 acre
+F00320,2023, Unlisted 85,Local,Y,40 kg,24 guntha
+F00321,2023,rampur,Improved,N,73 kg,1.2 acre
+F00322,2023, Amrapur,Improved,N,47 kg,4.075 acre
+F00323,2023, Belgaon,Improved,N,57 kg,150 guntha
+F00324,2023,Kalyanpur,Improved,Y,40 kg,157 guntha
+F00325,2023,dhanpur,Local,Y,81 kg,68 guntha
+F00326,2023,KALYANPUR,Improved,Y,27 kg,87 guntha
+F00327,2023,tarapur,Improved,Y,80 kg,1.8 acre
+F00328,2023, Dhanpur,Improved,Y,91 kg,2.775 acre
+F00329,2023, Jamunali,Improved,Y,69 kg,50 guntha
+F00330,2023, Lakhanpur,Local,Y,93 kg,1.65 acre
+F00331,2023,PALASA,Local,N,66 kg,113 guntha
+F00332,2023,uttarpada,Improved,N,54 kg,1.075 acre
+F00332,2023,Uttarpada,Improved,N,54 kg,43 guntha
+F00333,2023,HARISHPUR,Local,Y,84 kg,3.1 acre
+F00334,2023,Nuagaon,Improved,Y,27 kg,2.8 acre
+F00335,2023,Dhanpur,Improved,N,76 kg,71 guntha
+F00336,2023,rampur,Local,Y,43 kg,1.65 acre
+F00337,2023,tarapur,Local,N,64 kg,135 guntha
+F00338,2023,harishpur,Improved,Y,59 kg,128 guntha
+F00339,2023,KALYANPUR,Improved,N,76 kg,1.65 acre
+F00340,2023,rampur,Local,Y,73 kg,1.825 acre
+F00341,2023,Madhupur,Improved,Y,66 kg,2.1 acre
+F00342,2023, Rampur,Local,N,83 kg,0.825 acre
+F00343,2023,Harishpur,Local,N,17 kg,1.65 acre
+F00344,2023,Garhpada,Local,Y,81 kg,32 guntha
+F00345,2023, Jamunali,Improved,Y,79 kg,1.625 acre
+F00346,2023,Garhpada,Improved,Y,47 kg,3.425 acre
+F00347,2023,Nuagaon,Local,Y,99 kg,1.225 acre
+F00348,2023,Harishpur,Local,Y,33 kg,38 guntha
+F00349,2023,JAMUNALI,Local,Y,54 kg,0.925 acre
+F00350,2023,chandpur,Improved,Y,45 kg,1.9 acre
+F00351,2023,Lakhanpur,Improved,N,73 kg,0.95 acre
+F00352,2023, Rampur,Improved,N,89 kg,2.325 acre
+F00353,2023,jamunali,Improved,Y,66 kg,25 guntha
+F00354,2023,Madhupur,Local,N,96 kg,173 guntha
+F00355,2023, Nuagaon,Local,N,15 kg,0.4 acre
+F00356,2023,Belgaon,Improved,N,30 kg,27 guntha
+F00357,2023,Tarapur,Local,N,65 kg,1.375 acre
+F00357,2023,tarapur,Local,N,65 kg,1.375 acre
+F00358,2023, Jamunali,Local,Y,85 kg,2.75 acre
+F00359,2023,GARHPADA,Improved,N,50 kg,0.85 acre
+F00360,2023,LAKHANPUR,Improved,Y,46 kg,53 guntha
+F00361,2023,Sonepur,Improved,N,84 kg,1.925 acre
+F00362,2023,jamunali,Improved,N,60 kg,142 guntha
+F00363,2023,Palasa,Improved,Y,21 kg,174 guntha
+F00364,2023,Amrapur,Improved,N,44 kg,100 guntha
+F00365,2023,Garhpada,Local,N,81 kg,1.05 acre
+F00366,2023,Chandpur,Improved,Y,83 kg,1.625 acre
+F00367,2023,Lakhanpur,Local,Y,41 kg,21 guntha
+F00368,2023,JAMUNALI,Local,Y,48 kg,72 guntha
+F00369,2023,Nuagaon,Improved,Y,51 kg,59 guntha
+F00370,2023,UTTARPADA,Improved,N,32 kg,1.35 acre
+F00371,2023, Dhanpur,Improved,N,85 kg,1.35 acre
+F00372,2023,Jamunali,Improved,N,73 kg,33 guntha
+F00373,2023, Harishpur,Improved,Y,38 kg,1.025 acre
+F00374,2023,NUAGAON,Local,Y,18 kg,115 guntha
+F00375,2023,LAKHANPUR,Local,N,51 kg,67 guntha
+F00376,2023, Rampur,Improved,N,112 kg,1.325 acre
+F00377,2023,Nuagaon,Improved,N,115 kg,110 guntha
+F00378,2023,uttarpada,Improved,Y,73 kg,78 guntha
+F00379,2023,rampur,Improved,Y,50 kg,1.225 acre
+F00380,2023,Sonepur,Improved,N,20 kg,155 guntha
+F00381,2023,CHANDPUR,Local,N,57 kg,1.85 acre
+F00382,2023, Nuagaon,Improved,Y,43 kg,0.4 acre
+F00383,2023,Rampur,Improved,N,96 kg,0.825 acre
+F00384,2023,Amrapur,Improved,N,64 kg,3.55 acre
+F00385,2023,belgaon,Improved,N,65 kg,44 guntha
+F00386,2023,Nuagaon,Local,Y,85 kg,60 guntha
+F00387,2023,Dhanpur,Local,N,90 kg,1.525 acre
+F00388,2023,Chandpur,Improved,Y,85 kg,4.225 acre
+F00389,2023, Kalyanpur,Local,N,63 kg,71 guntha
+F00390,2023,Sonepur,Local,N,68 kg,1.35 acre
+F00391,2023, Palasa,Local,N,54 kg,3.925 acre
+F00392,2023,uttarpada,Improved,N,75 kg,2.5 acre
+F00393,2023,madhupur,Improved,Y,54 kg,44 guntha
+F00394,2023,palasa,Local,Y,23 kg,178 guntha
+F00395,2023, Kalyanpur,Improved,N,42 kg,2.7 acre
+F00396,2023,JAMUNALI,Local,Y,39 kg,52 guntha
+F00397,2023, Jamunali,Improved,Y,66 kg,152 guntha
+F00398,2023, Rampur,Improved,Y,34 kg,57 guntha
+F00399,2023,chandpur,Local,Y,70 kg,51 guntha
+F00400,2023, Jamunali,Improved,N,63 kg,1.35 acre
+F00401,2023, Palasa,Improved,N,65 kg,135 guntha
+F00402,2023,DHANPUR,Local,Y,54 kg,38 guntha
+F00403,2023,Harishpur,Improved,N,108 kg,0.525 acre
+F00404,2023,kalyanpur,Improved,Y,103 kg,1.55 acre
+F00405,2023, Kalyanpur,Improved,N,43 kg,53 guntha
+F00406,2023,Chandpur,Local,N,97 kg,1.9 acre
+F00407,2023,tarapur,Local,Y,82 kg,1.85 acre
+F00408,2023,Sonepur,Local,N,76 kg,1.075 acre
+F00409,2023,Lakhanpur,Improved,N,32 kg,17 guntha
+F00410,2023,madhupur,Improved,N,53 kg,0.775 acre
+F00411,2023,Belgaon,Improved,Y,72 kg,36 guntha
+F00412,2023,tarapur,Improved,N,31 kg,2.9 acre
+F00413,2023,PALASA,Local,N,74 kg,94 guntha
+F00414,2023,Amrapur,Local,N,106 kg,3.725 acre
+F00415,2023,Nuagaon,Improved,Y,49 kg,143 guntha
+F00416,2023,Lakhanpur,Local,Y,70 kg,125 guntha
+F00417,2023,Palasa,Improved,N,53 kg,1.6 acre
+F00418,2023,Kalyanpur,Local,Y,45 kg,174 guntha
+F00419,2023, Lakhanpur,Improved,Y,70 kg,4.4 acre
+F00420,2023, Uttarpada,Local,Y,49 kg,20 guntha
+F00421,2023,DHANPUR,Local,N,55 kg,64 guntha
+F00422,2023,Uttarpada,Improved,Y,80 kg,41 guntha
+F00423,2023, Palasa,Improved,Y,57 kg,59 guntha
+F00424,2023,Palasa,Local,Y,75 kg,1.325 acre
+F00425,2023,Sonepur,Local,Y,24 kg,73 guntha
+F00426,2023,Chandpur,Local,N,112 kg,176 guntha
+F00427,2023,belgaon,Improved,Y,88 kg,3.55 acre
+F00428,2023, Amrapur,Improved,Y,64 kg,1.95 acre
+F00429,2023,Kalyanpur,Improved,Y,43 kg,172 guntha
+F00430,2023,KALYANPUR,Improved,Y,40 kg,135 guntha
+F00431,2023, Lakhanpur,Improved,N,32 kg,2 acre
+F00432,2023,RAMPUR,Improved,N,41 kg,32 guntha
+F00433,2023,DHANPUR,Local,Y,68 kg,1.625 acre
+F00434,2023,DHANPUR,Local,N,83 kg,65 guntha
+F00435,2023,Dhanpur,Local,N,52 kg,1.225 acre
+F00436,2023,Nuagaon,Local,N,56 kg,47 guntha
+F00437,2023, Harishpur,Improved,N,58 kg,4.075 acre
+F00438,2023,tarapur,Improved,N,88 kg,141 guntha
+F00439,2023,Jamunali,Local,Y,34 kg,3.55 acre
+F00439,2023, Jamunali,Local,Y,34 kg,142 guntha
+F00440,2023,kalyanpur,Improved,Y,99 kg,1.95 acre
+F00441,2023,Palasa,Improved,N,41 kg,39 guntha
+F00442,2023, Chandpur,Improved,Y,54 kg,170 guntha
+F00443,2023, Garhpada,Local,Y,58 kg,32 guntha
+F00444,2023,TARAPUR,Local,N,73 kg,1.6 acre
+F00445,2023,harishpur,Improved,N,54 kg,49 guntha
+F00446,2023, Harishpur,Local,N,42 kg,34 guntha
+F00447,2023,AMRAPUR,Improved,Y,73 kg,2.125 acre
+F00448,2023,nuagaon,Improved,Y,25 kg,2.425 acre
+F00449,2023,chandpur,Local,N,83 kg,93 guntha
+F00450,2023, Palasa,Local,Y,42 kg,1.175 acre
+F00451,2023,kalyanpur,Local,N,80 kg,168 guntha
+F00452,2023,Lakhanpur,Improved,Y,59 kg,3.375 acre
+F00453,2023,UTTARPADA,Improved,N,37 kg,1.9 acre
+F00454,2023,Nuagaon,Local,N,92 kg,0.525 acre
+F00455,2023, Garhpada,Local,N,45 kg,67 guntha
+F00456,2023,Dhanpur,Local,Y,64 kg,2.2 acre
+F00457,2023,UTTARPADA,Local,N,46 kg,74 guntha
+F00458,2023,JAMUNALI,Improved,N,64 kg,50 guntha
+F00459,2023,Sonepur,Local,Y,93 kg,49 guntha
+F00460,2023,Sonepur,Local,N,31 kg,50 guntha
+F00461,2023,dhanpur,Improved,N,64 kg,4.25 acre
+F00462,2023,AMRAPUR,Local,Y,123 kg,110 guntha
+F00463,2023,jamunali,Improved,Y,51 kg,1.65 acre
+F00464,2023,nuagaon,Improved,N,27 kg,34 guntha
+F00465,2023,Kalyanpur,Local,Y,28 kg,30 guntha
+F00466,2023, Chandpur,Local,N,38 kg,73 guntha
+F00467,2023,Belgaon,Local,Y,76 kg,0.725 acre
+F00468,2023,Garhpada,Improved,N,65 kg,41 guntha
+F00469,2023,Dhanpur,Improved,Y,55 kg,54 guntha
+F00470,2023,BELGAON,Improved,Y,53 kg,1.5 acre
+F00471,2023, Chandpur,Improved,Y,116 kg,163 guntha
+F00472,2023,DHANPUR,Local,Y,69 kg,60 guntha
+F00473,2023,Lakhanpur,Local,Y,73 kg,55 guntha
+F00474,2023, Rampur,Improved,Y,83 kg,1.075 acre
+F00475,2023,Chandpur,Local,Y,128 kg,4.15 acre
+F00476,2023,HARISHPUR,Improved,Y,61 kg,110 guntha
+F00477,2023,Amrapur,Local,N,36 kg,3.175 acre
+F00478,2023,NUAGAON,Local,Y,41 kg,74 guntha
+F00479,2023,Harishpur,Improved,N,85 kg,3.375 acre
+F00480,2023,Belgaon,Improved,Y,49 kg,3.975 acre
+F00481,2023,Uttarpada,Improved,N,50 kg,16 guntha
+F00482,2023,madhupur,Local,N,57 kg,63 guntha
+F00483,2023,Madhupur,Improved,N,16 kg,1.35 acre
+F00484,2023,TARAPUR,Improved,N,38 kg,2.275 acre
+F00485,2023,jamunali,Improved,Y,71 kg,55 guntha
+F00486,2023,Dhanpur,Improved,Y,96 kg,2.6 acre
+F00487,2023,Palasa,Local,N,67 kg,3.225 acre
+F00488,2023, Garhpada,Improved,Y,14 kg,64 guntha
+F00489,2023, Lakhanpur,Improved,N,89 kg,51 guntha
+F00490,2023,rampur,Local,Y,85 kg,76 guntha
+F00491,2023,Dhanpur,Improved,N,57 kg,3.575 acre
+F00492,2023,rampur,Local,Y,71 kg,1 acre
+F00493,2023,kalyanpur,Improved,Y,94 kg,118 guntha
+F00494,2023, Jamunali,Improved,Y,62 kg,58 guntha
+F00495,2023,LAKHANPUR,Improved,N,17 kg,140 guntha
+F00496,2023,SONEPUR,Local,N,57 kg,77 guntha
+F00497,2023,Rampur,Local,Y,65 kg,176 guntha
+F00498,2023,CHANDPUR,Improved,Y,74 kg,109 guntha
+F00499,2023,Amrapur,Local,Y,32 kg,79 guntha
+F00500,2023,Rampur,Local,Y,29 kg,2.875 acre
+F00501,2023,Lakhanpur,Local,Y,53 kg,77 guntha
+F00502,2023,Sonepur,Improved,Y,18 kg,23 guntha
+F00503,2023,Chandpur,Improved,Y,79 kg,1.55 acre
+F00504,2023,LAKHANPUR,Local,N,74 kg,1.875 acre
+F00505,2023, Madhupur,Improved,N,75 kg,55 guntha
+F00506,2023, Uttarpada,Local,Y,67 kg,0.425 acre
+F00507,2023,Jamunali,Local,Y,39 kg,1.575 acre
+F00508,2023, Kalyanpur,Improved,Y,34 kg,1.975 acre
+F00509,2023,chandpur,Improved,N,83 kg,2.475 acre
+F00510,2023,Lakhanpur,Local,Y,74 kg,4.175 acre
+F00511,2023,Tarapur,Local,N,109 kg,21 guntha
+F00512,2023,Garhpada,Local,N,85 kg,1.225 acre
+F00513,2023,JAMUNALI,Local,N,25 kg,1.875 acre
+F00514,2023,belgaon,Local,Y,0 kg,180 guntha
+F00515,2023,Dhanpur,Improved,N,76 kg,4.1 acre
+F00516,2023,Belgaon,Improved,Y,72 kg,82 guntha
+F00517,2023,dhanpur,Improved,Y,52 kg,62 guntha
+F00518,2023, Palasa,Improved,Y,37 kg,1.625 acre
+F00519,2023,SONEPUR,Local,N,67 kg,4.4 acre
+F00520,2023,DHANPUR,Improved,Y,101 kg,167 guntha
+F00521,2023,Amrapur,Local,N,62 kg,37 guntha
+F00522,2023,kalyanpur,Local,Y,60 kg,38 guntha
+F00523,2023,dhanpur,Improved,Y,8 kg,1.925 acre
+F00524,2023,Madhupur,Improved,Y,14 kg,2.925 acre
+F00525,2023,NUAGAON,Local,Y,61 kg,111 guntha
+F00526,2023,Chandpur,Improved,N,57 kg,3.8 acre
+F00527,2023, Garhpada,Local,Y,0 kg,0.55 acre
+F00528,2023,Lakhanpur,Local,Y,88 kg,1.9 acre
+F00529,2023,DHANPUR,Improved,N,33 kg,27 guntha
+F00530,2023,belgaon,Improved,Y,65 kg,0.575 acre
+F00531,2023,Chandpur,Improved,N,74 kg,77 guntha
+F00532,2023, Chandpur,Improved,N,85 kg,78 guntha
+F00533,2023, Rampur,Local,Y,60 kg,36 guntha
+F00534,2023,Kalyanpur,Improved,Y,58 kg,40 guntha
+F00535,2023,Belgaon,Local,N,69 kg,80 guntha
+F00536,2023,rampur,Improved,Y,113 kg,1.425 acre
+F00537,2023, Jamunali,Improved,Y,73 kg,46 guntha
+F00538,2023,lakhanpur,Improved,N,45 kg,177 guntha
+F00539,2023,Kalyanpur,Improved,Y,49 kg,1.675 acre
+F00540,2023,garhpada,Local,Y,67 kg,2.9 acre
+F00541,2023,Chandpur,Improved,Y,25 kg,0.725 acre
+F00542,2023, Lakhanpur,Improved,Y,69 kg,65 guntha
+F00543,2023,Garhpada,Local,Y,71 kg,1.225 acre
+F00544,2023,jamunali,Improved,N,63 kg,85 guntha
+F00545,2023,Uttarpada,Improved,Y,74 kg,1.275 acre
+F00546,2023,Lakhanpur,Local,N,33 kg,61 guntha
+F00547,2023, Jamunali,Improved,N,37 kg,3.125 acre
+F00548,2023,Sonepur,Improved,N,82 kg,1.75 acre
+F00549,2023,BELGAON,Improved,N,20 kg,1.7 acre
+F00550,2023,Amrapur,Local,Y,66 kg,3.875 acre
+F00550,2023, Amrapur,Local,Y,66 kg,155 guntha
+F00551,2023,Rampur,Improved,Y,57 kg,2.025 acre
+F00552,2023,Uttarpada,Local,N,60 kg,4.25 acre
+F00553,2023, Rampur,Local,N,83 kg,16 guntha
+F00554,2023, Amrapur,Improved,N,81 kg,119 guntha
+F00555,2023,madhupur,Improved,N,44 kg,2.775 acre
+F00556,2023,Harishpur,Improved,Y,48 kg,103 guntha
+F00557,2023,NUAGAON,Improved,Y,48 kg,1.475 acre
+F00558,2023, Palasa,Local,N,72 kg,2.8 acre
+F00559,2023,NUAGAON,Local,N,2 kg,56 guntha
+F00560,2023, Harishpur,Improved,Y,55 kg,54 guntha
+F00561,2023,Garhpada,Local,N,51 kg,2.25 acre
+F00562,2023, Amrapur,Local,N,92 kg,0.975 acre
+F00563,2023,Harishpur,Improved,Y,89 kg,3.1 acre
+F00564,2023, Belgaon,Local,N,84 kg,1.275 acre
+F00565,2023,KALYANPUR,Local,N,46 kg,1.15 acre
+F00566,2023,belgaon,Local,N,61 kg,173 guntha
+F00567,2023,Palasa,Local,Y,78 kg,73 guntha
+F00568,2023,Madhupur,Local,N,77 kg,1.25 acre
+F00569,2023,TARAPUR,Improved,N,89 kg,3.1 acre
+F00570,2023,BELGAON,Improved,Y,99 kg,
+F00571,2023,Kalyanpur,Improved,N,65 kg,3.45 acre
+F00572,2023,Tarapur,Local,N,44 kg,98 guntha
+F00573,2023,jamunali,Improved,Y,67 kg,0.8 acre
+F00574,2023,Amrapur,Improved,N,40 kg,1.975 acre
+F00575,2023,tarapur,Improved,Y,76 kg,44 guntha
+F00576,2023,Tarapur,Improved,N,72 kg,178 guntha
+F00577,2023,Lakhanpur,Improved,Y,81 kg,60 guntha
+F00578,2023,amrapur,Local,Y,52 kg,1.8 acre
+F00579,2023,Harishpur,Local,N,13 kg,17 guntha
+F00580,2023,belgaon,Local,Y,28 kg,74 guntha
+F00581,2023,Uttarpada,Improved,N,101 kg,47 guntha
+F00582,2023,Madhupur,Local,Y,81 kg,132 guntha
+F00583,2023,NUAGAON,Local,Y,61 kg,75 guntha
+F00584,2023,Amrapur,Local,N,33 kg,103 guntha
+F00585,2023,Madhupur,Local,N,49 kg,40 guntha
+F00586,2023, Kalyanpur,Improved,N,50 kg,56 guntha
+F00587,2023,UTTARPADA,Local,N,61 kg,169 guntha
+F00588,2023,MADHUPUR,Improved,N,99 kg,2.7 acre
+F00589,2023,GARHPADA,Local,N,57 kg,0.7 acre
+F00590,2023, Belgaon,Local,Y,86 kg,72 guntha
+F00591,2023,NUAGAON,Improved,Y,62 kg,3.55 acre
+F00592,2023,Chandpur,Improved,Y,61 kg,4.15 acre
+F00593,2023,Tarapur,Improved,Y,63 kg,0.525 acre
+F00594,2023, Tarapur,Local,N,28 kg,3.375 acre
+F00595,2023,RAMPUR,Local,Y,61 kg,27 guntha
+F00596,2023,Harishpur,Improved,N,67 kg,78 guntha
+F00597,2023,Kalyanpur,Local,N,24 kg,64 guntha
+F00598,2023,madhupur,Local,Y,95 kg,1.2 acre
+F00599,2023,garhpada,Local,N,55 kg,20 guntha
+F00599,2023,GARHPADA,Local,N,55 kg,0.5 acre
+F00600,2023,dhanpur,Local,Y,45 kg,130 guntha
+F00601,2023,Jamunali,Local,Y,82 kg,79 guntha
+F00602,2023,SONEPUR,Improved,Y,74 kg,169 guntha
+F00603,2023,sonepur,Local,Y,80 kg,1.325 acre
+F00604,2023,Uttarpada,Improved,Y,50 kg,96 guntha
+F00605,2023,Jamunali,Local,N,53 kg,142 guntha
+F00606,2023,TARAPUR,Local,Y,69 kg,1.4 acre
+F00607,2023, Palasa,Improved,Y,50 kg,98 guntha
+F00608,2023,Uttarpada,Local,Y,76 kg,1.375 acre
+F00609,2023, Nuagaon,Local,N,40 kg,31 guntha
+F00610,2023,DHANPUR,Local,Y,79 kg,76 guntha
+F00611,2023,Palasa,Improved,N,77 kg,0.475 acre
+F00612,2023,DHANPUR,Local,N,92 kg,1.9 acre
+F00613,2023,belgaon,Local,N,73 kg,1.175 acre
+F00614,2023,DHANPUR,Improved,Y,86 kg,2.425 acre
+F00615,2023,HARISHPUR,Improved,Y,58 kg,2.6 acre
+F00616,2023, Nuagaon,Local,N,30 kg,3.9 acre
+F00617,2023,PALASA,Local,N,60 kg,2.9 acre
+F00618,2023,Palasa,Improved,N,93 kg,84 guntha
+F00619,2023,Nuagaon,Local,Y,95 kg,129 guntha
+F00620,2023,Garhpada,Local,Y,85 kg,82 guntha
+F00621,2023,Chandpur,Improved,N,34 kg,0.4 acre
+F00622,2023, Rampur,Local,Y,62 kg,28 guntha
+F00623,2023,Amrapur,Local,Y,87 kg,149 guntha
+F00624,2023,KALYANPUR,Improved,Y,81 kg,54 guntha
+F00625,2023,RAMPUR,Local,N,50 kg,72 guntha
+F00626,2023,BELGAON,Local,N,77 kg,0.7 acre
+F00627,2023,sonepur,Improved,N,99 kg,4.475 acre
+F00628,2023,Belgaon,Improved,N,106 kg,71 guntha
+F00629,2023,AMRAPUR,Improved,Y,60 kg,84 guntha
+F00630,2023,uttarpada,Improved,N,13 kg,66 guntha
+F00631,2023,jamunali,Local,Y,44 kg,1.375 acre
+F00632,2023,harishpur,Local,N,111 kg,65 guntha
+F00633,2023,madhupur,Local,N,55 kg,1.8 acre
+F00634,2023, Belgaon,Improved,N,87 kg,161 guntha
+F00635,2023,Palasa,Improved,N,86 kg,2.4 acre
+F00636,2023,Madhupur,Local,Y,15 kg,2.3 acre
+F00637,2023,Rampur,Local,N,57 kg,1.125 acre
+F00638,2023,Amrapur,Improved,Y,74 kg,81 guntha
+F00639,2023, Harishpur,Local,Y,62 kg,1.25 acre
+F00640,2023,RAMPUR,Local,N,84 kg,1.475 acre
+F00641,2023,Belgaon,Improved,Y,64 kg,78 guntha
+F00642,2023,harishpur,Improved,N,41 kg,1.225 acre
+F00643,2023,Garhpada,Improved,Y,117 kg,3 acre
+F00644,2023, Amrapur,Local,N,52 kg,21 guntha
+F00645,2023, Harishpur,Local,Y,76 kg,1.125 acre
+F00646,2023,Tarapur,Local,N,98 kg,1.7 acre
+F00647,2023,Belgaon,Improved,N,82 kg,1.225 acre
+F00648,2023,Chandpur,Local,N,77 kg,52 guntha
+F00648,2023, Chandpur,Local,N,77 kg,52 guntha
+F00649,2023,lakhanpur,Improved,Y,35 kg,2.475 acre
+F00650,2023,tarapur,Improved,N,40 kg,3 acre
+F00651,2024,rampur,Local,N,65 kg,169 guntha
+F00652,2024,Nuagaon,Improved,N,54 kg,4.15 acre
+F00653,2024, Uttarpada,Local,N,43 kg,23 guntha
+F00654,2024,nuagaon,Local,Y,69 kg,70 guntha
+F00655,2024,Lakhanpur,Local,Y,74 kg,41 guntha
+F00656,2024,Sonepur,Improved,N,64 kg,26 guntha
+F00657,2024,Uttarpada,Local,Y,104 kg,69 guntha
+F00658,2024,dhanpur,Local,Y,55 kg,1.925 acre
+F00659,2024,Nuagaon,Local,Y,63 kg,60 guntha
+F00660,2024,AMRAPUR,Improved,N,78 kg,3.35 acre
+F00661,2024,Kalyanpur,Improved,N,114 kg,40 guntha
+F00662,2024,Dhanpur,Improved,Y,41 kg,127 guntha
+F00663,2024,Tarapur,Improved,Y,60 kg,27 guntha
+F00664,2024,JAMUNALI,Improved,Y,44 kg,1.075 acre
+F00665,2024,jamunali,Improved,Y,97 kg,73 guntha
+F00666,2024,Nuagaon,Improved,Y,84 kg,59 guntha
+F00667,2024, Jamunali,Improved,Y,43 kg,45 guntha
+F00668,2024,Rampur,Local,N,11 kg,0.5 acre
+F00669,2024, Amrapur,Improved,N,54 kg,2.775 acre
+F00670,2024,Harishpur,Improved,N,35 kg,60 guntha
+F00671,2024,kalyanpur,Local,Y,55 kg,23 guntha
+F00672,2024,Jamunali,Improved,N,39 kg,1.2 acre
+F00673,2024, Dhanpur,Local,Y,79 kg,3.175 acre
+F00674,2024,Jamunali,Improved,Y,84 kg,74 guntha
+F00675,2024,Chandpur,Improved,N,67 kg,0.6 acre
+F00676,2024,Belgaon,Local,N,74 kg,93 guntha
+F00677,2024,JAMUNALI,Improved,Y,55 kg,1.825 acre
+F00678,2024,TARAPUR,Local,Y,46 kg,
+F00679,2024,Garhpada,Improved,Y,82 kg,28 guntha
+F00680,2024,Palasa,Improved,N,27 kg,133 guntha
+F00681,2024,Uttarpada,Local,Y,81 kg,0.55 acre
+F00682,2024,Sonepur,Improved,Y,75 kg,3.2 acre
+F00683,2024,TARAPUR,Local,Y,54 kg,17 guntha
+F00684,2024,Sonepur,Local,N,48 kg,0.85 acre
+F00685,2024,BELGAON,Improved,N,46 kg,1.35 acre
+F00686,2024,Belgaon,Local,N,55 kg,3.325 acre
+F00687,2024,Chandpur,Improved,Y,71 kg,2.675 acre
+F00688,2024, Nuagaon,Local,Y,56 kg,2 acre
+F00689,2024,PALASA,Improved,Y,87 kg,23 guntha
+F00690,2024,uttarpada,Improved,Y,70 kg,1.875 acre
+F00691,2024,rampur,Improved,N,84 kg,59 guntha
+F00692,2024, Tarapur,Local,N,78 kg,53 guntha
+F00693,2024,jamunali,Improved,N,76 kg,1.15 acre
+F00694,2024,Harishpur,Local,N,66 kg,1.65 acre
+F00695,2024,KALYANPUR,Improved,N,16 kg,4 acre
+F00696,2024,Amrapur,Local,N,45 kg,0.725 acre
+F00697,2024, Palasa,Local,Y,41 kg,1.9 acre
+F00698,2024, Chandpur,Improved,Y,47 kg,1.575 acre
+F00699,2024,Sonepur,Improved,Y,90 kg,1.95 acre
+F00700,2024,LAKHANPUR,Improved,Y,56 kg,0.8 acre
+F00701,2024, Dhanpur,Improved,N,59 kg,124 guntha
+F00702,2024,Sonepur,Local,Y,89 kg,141 guntha
+F00703,2024,madhupur,Improved,N,30 kg,3.6 acre
+F00704,2024,Tarapur,Local,N,77 kg,80 guntha
+F00705,2024,Tarapur,Local,N,64 kg,24 guntha
+F00706,2024,PALASA,Improved,N,84 kg,1.2 acre
+F00707,2024,chandpur,Improved,Y,38 kg,1.25 acre
+F00708,2024,NUAGAON,Local,N,81 kg,146 guntha
+F00709,2024,Palasa,Local,Y,65 kg,75 guntha
+F00710,2024,madhupur,Improved,Y,42 kg,61 guntha
+F00711,2024,UNLISTED 94,Local,N,67 kg,31 guntha
+F00712,2024, Lakhanpur,Local,N,61 kg,43 guntha
+F00713,2024,Madhupur,Local,N,70 kg,4.125 acre
+F00714,2024,Amrapur,Improved,Y,80 kg,177 guntha
+F00715,2024,Belgaon,Improved,N,104 kg,0.8 acre
+F00716,2024, Nuagaon,Improved,Y,32 kg,3.15 acre
+F00717,2024,amrapur,Improved,Y,63 kg,1.9 acre
+F00718,2024,Garhpada,Improved,Y,52 kg,1.3 acre
+F00719,2024,amrapur,Improved,N,43 kg,3.175 acre
+F00720,2024,nuagaon,Improved,N,40 kg,62 guntha
+F00721,2024, Sonepur,Local,Y,43 kg,99 guntha
+F00722,2024, Garhpada,Local,Y,55 kg,0.975 acre
+F00723,2024,Garhpada,Local,Y,40 kg,169 guntha
+F00724,2024,Sonepur,Improved,Y,34 kg,17 guntha
+F00725,2024,CHANDPUR,Improved,N,52 kg,1.95 acre
+F00726,2024, Amrapur,Local,Y,52 kg,1.55 acre
+F00727,2024,Garhpada,Improved,Y,31 kg,126 guntha
+F00728,2024,tarapur,Local,N,36 kg,1.35 acre
+F00729,2024,Harishpur,Improved,N,97 kg,0.425 acre
+F00730,2024,harishpur,Improved,Y,111 kg,69 guntha
+F00731,2024,UTTARPADA,Local,N,0 kg,1 acre
+F00732,2024,JAMUNALI,Local,N,41 kg,
+F00733,2024,Dhanpur,Improved,Y,61 kg,20 guntha
+F00734,2024, Palasa,Improved,Y,61 kg,3.925 acre
+F00735,2024,DHANPUR,Local,N,86 kg,67 guntha
+F00736,2024,Palasa,Improved,N,70 kg,4.15 acre
+F00737,2024,Jamunali,Improved,Y,82 kg,95 guntha
+F00738,2024,RAMPUR,Improved,N,74 kg,84 guntha
+F00739,2024,dhanpur,Improved,N,54 kg,1.15 acre
+F00740,2024,JAMUNALI,Improved,Y,27 kg,79 guntha
+F00741,2024, Rampur,Improved,Y,99 kg,2.65 acre
+F00742,2024,tarapur,Local,N,108 kg,41 guntha
+F00743,2024,Amrapur,Improved,Y,52 kg,1.65 acre
+F00744,2024,palasa,Improved,Y,68 kg,0.45 acre
+F00745,2024,Garhpada,Improved,Y,52 kg,3.325 acre
+F00746,2024,GARHPADA,Local,Y,46 kg,24 guntha
+F00747,2024,Rampur,Local,Y,96 kg,0.7 acre
+F00748,2024,Rampur,Local,N,53 kg,72 guntha
+F00749,2024,Madhupur,Improved,Y,78 kg,99 guntha
+F00750,2024,Jamunali,Local,N,31 kg,1.325 acre
+F00751,2024,belgaon,Local,N,115 kg,0.875 acre
+F00752,2024,BELGAON,Improved,Y,41 kg,60 guntha
+F00753,2024,Rampur,Local,Y,60 kg,1.05 acre
+F00754,2024,Madhupur,Improved,Y,61 kg,3.05 acre
+F00755,2024, Belgaon,Improved,N,86 kg,2.05 acre
+F00756,2024, Garhpada,Improved,N,85 kg,43 guntha
+F00757,2024,CHANDPUR,Local,N,91 kg,71 guntha
+F00758,2024,Palasa,Improved,N,113 kg,49 guntha
+F00759,2024,MADHUPUR,Improved,Y,46 kg,71 guntha
+F00760,2024,Harishpur,Improved,N,45 kg,3.925 acre
+F00761,2024,jamunali,Local,N,25 kg,0.525 acre
+F00762,2024,Tarapur,Improved,N,82 kg,1.775 acre
+F00763,2024,RAMPUR,Improved,Y,70 kg,1.425 acre
+F00764,2024,Garhpada,Improved,Y,85 kg,34 guntha
+F00765,2024,nuagaon,Improved,N,47 kg,2.15 acre
+F00766,2024,SONEPUR,Local,N,68 kg,142 guntha
+F00767,2024,Garhpada,Improved,Y,13 kg,1.25 acre
+F00768,2024,Tarapur,Local,N,106 kg,74 guntha
+F00769,2024, Belgaon,Local,N,60 kg,116 guntha
+F00770,2024,MADHUPUR,Improved,N,45 kg,54 guntha
+F00771,2024, Dhanpur,Improved,Y,102 kg,169 guntha
+F00771,2024,DHANPUR,Improved,Y,102 kg,4.225 acre
+F00772,2024,garhpada,Local,N,73 kg,17 guntha
+F00773,2024,harishpur,Improved,N,34 kg,41 guntha
+F00774,2024, Lakhanpur,Improved,N,26 kg,1.3 acre
+F00775,2024,JAMUNALI,Improved,N,76 kg,1.1 acre
+F00776,2024,UTTARPADA,Improved,N,106 kg,56 guntha
+F00777,2024,Uttarpada,Local,Y,35 kg,108 guntha
+F00778,2024, Tarapur,Local,N,70 kg,64 guntha
+F00779,2024,Rampur,Local,Y,59 kg,68 guntha
+F00780,2024,amrapur,Improved,N,65 kg,1.525 acre
+F00781,2024,Nuagaon,Local,N,64 kg,1.925 acre
+F00782,2024,Madhupur,Local,N,64 kg,3.225 acre
+F00783,2024,Palasa,Improved,Y,55 kg,0.85 acre
+F00784,2024,Harishpur,Improved,Y,29 kg,45 guntha
+F00785,2024,Kalyanpur,Local,Y,82 kg,93 guntha
+F00786,2024,Madhupur,Local,N,75 kg,56 guntha
+F00786,2024,madhupur,Local,N,75 kg,1.4 acre
+F00787,2024,lakhanpur,Local,Y,79 kg,1.95 acre
+F00788,2024,Belgaon,Improved,Y,55 kg,2.775 acre
+F00789,2024,Uttarpada,Improved,N,60 kg,110 guntha
+F00790,2024,nuagaon,Local,Y,62 kg,1.4 acre
+F00791,2024,Lakhanpur,Local,N,46 kg,1.3 acre
+F00792,2024,Kalyanpur,Improved,Y,68 kg,66 guntha
+F00793,2024,Uttarpada,Improved,N,60 kg,44 guntha
+F00794,2024,Lakhanpur,Local,N,48 kg,0.55 acre
+F00795,2024,lakhanpur,Improved,N,27 kg,52 guntha
+F00796,2024, Amrapur,Local,N,101 kg,4.375 acre
+F00797,2024,Dhanpur,Local,Y,27 kg,0.45 acre
+F00798,2024,Sonepur,Local,Y,22 kg,119 guntha
+F00799,2024,nuagaon,Local,Y,110 kg,44 guntha
+F00800,2024,Kalyanpur,Local,N,26 kg,1.8 acre
+F00801,2024,Tarapur,Improved,N,43 kg,1.425 acre
+F00802,2024,UTTARPADA,Local,Y,78 kg,4 acre
+F00803,2024,LAKHANPUR,Local,Y,31 kg,91 guntha
+F00804,2024,Garhpada,Improved,N,43 kg,1.225 acre
+F00805,2024,Harishpur,Improved,N,30 kg,56 guntha
+F00806,2024,amrapur,Local,Y,55 kg,1.425 acre
+F00807,2024, Chandpur,Local,Y,96 kg,65 guntha
+F00808,2024,Tarapur,Local,N,86 kg,43 guntha
+F00809,2024,Kalyanpur,Local,Y,70 kg,3.95 acre
+F00810,2024,Rampur,Improved,Y,36 kg,89 guntha
+F00811,2024,RAMPUR,Local,Y,66 kg,32 guntha
+F00812,2024,garhpada,Local,N,46 kg,1.85 acre
+F00813,2024,Rampur,Local,N,57 kg,4.1 acre
+F00814,2024,harishpur,Local,Y,43 kg,168 guntha
+F00815,2024, Lakhanpur,Improved,Y,27 kg,0 guntha
+F00816,2024,Dhanpur,Local,N,61 kg,116 guntha
+F00817,2024,NUAGAON,Improved,Y,69 kg,2.5 acre
+F00818,2024,Sonepur,Local,Y,68 kg,50 guntha
+F00819,2024, Belgaon,Local,N,45 kg,118 guntha
+F00820,2024,PALASA,Local,Y,106 kg,1.2 acre
+F00821,2024,PALASA,Local,Y,43 kg,1.325 acre
+F00822,2024,Amrapur,Local,N,31 kg,150 guntha
+F00823,2024, Nuagaon,Improved,Y,49 kg,34 guntha
+F00824,2024,Sonepur,Improved,N,51 kg,22 guntha
+F00825,2024,GARHPADA,Local,N,38 kg,30 guntha
+F00826,2024,Rampur,Improved,N,54 kg,2.775 acre
+F00827,2024,Chandpur,Local,N,62 kg,55 guntha
+F00828,2024, Garhpada,Local,N,65 kg,3.725 acre
+F00828,2024,Garhpada,Local,N,65 kg,3.725 acre
+F00829,2024,NUAGAON,Local,Y,53 kg,2.225 acre
+F00830,2024,JAMUNALI,Improved,Y,76 kg,88 guntha
+F00831,2024,kalyanpur,Improved,Y,37 kg,1.775 acre
+F00832,2024, Uttarpada,Improved,N,76 kg,78 guntha
+F00833,2024, Palasa,Improved,Y,41 kg,82 guntha
+F00834,2024, Dhanpur,Local,Y,113 kg,16 guntha
+F00835,2024,Rampur,Local,N,71 kg,0.475 acre
+F00836,2024,Belgaon,Improved,N,60 kg,2.075 acre
+F00837,2024,Chandpur,Improved,N,36 kg,0.8 acre
+F00838,2024,Belgaon,Improved,N,82 kg,77 guntha
+F00839,2024, Dhanpur,Improved,Y,78 kg,136 guntha
+F00840,2024,garhpada,Local,Y,44 kg,1.85 acre
+F00841,2024,Dhanpur,Local,N,107 kg,101 guntha
+F00842,2024,Nuagaon,Local,N,78 kg,43 guntha
+F00843,2024,Rampur,Improved,Y,24 kg,30 guntha
+F00844,2024,CHANDPUR,Improved,N,72 kg,1.475 acre
+F00845,2024,lakhanpur,Improved,Y,77 kg,179 guntha
+F00846,2024,garhpada,Local,N,51 kg,57 guntha
+F00847,2024,Jamunali,Local,Y,56 kg,105 guntha
+F00848,2024,Kalyanpur,Improved,N,74 kg,67 guntha
+F00849,2024,LAKHANPUR,Improved,N,48 kg,3.025 acre
+F00850,2024,Tarapur,Improved,Y,56 kg,2.6 acre
+F00851,2024, Belgaon,Local,N,81 kg,168 guntha
+F00852,2024,Rampur,Local,N,87 kg,0.45 acre
+F00853,2024,kalyanpur,Local,N,68 kg,2.1 acre
+F00854,2024,Palasa,Local,Y,78 kg,29 guntha
+F00855,2024,amrapur,Local,Y,50 kg,113 guntha
+F00856,2024,uttarpada,Improved,N,74 kg,0.7 acre
+F00857,2024,lakhanpur,Improved,N,84 kg,86 guntha
+F00857,2024,Lakhanpur,Improved,N,84 kg,2.15 acre
+F00858,2024, Sonepur,Local,N,64 kg,3.075 acre
+F00859,2024,Dhanpur,Local,Y,60 kg,68 guntha
+F00860,2024,HARISHPUR,Improved,N,82 kg,116 guntha
+F00861,2024,Madhupur,Local,N,79 kg,0.9 acre
+F00862,2024,Madhupur,Local,Y,104 kg,1.075 acre
+F00863,2024, Jamunali,Local,N,56 kg,1.15 acre
+F00864,2024,uttarpada,Local,N,0 kg,68 guntha
+F00865,2024,Belgaon,Improved,N,36 kg,59 guntha
+F00866,2024,madhupur,Improved,N,70 kg,4.175 acre
+F00867,2024,Chandpur,Improved,Y,48 kg,1.875 acre
+F00868,2024, Uttarpada,Improved,Y,61 kg,55 guntha
+F00869,2024,Unlisted 98,Improved,N,56 kg,0.7 acre
+F00870,2024,Kalyanpur,Improved,Y,65 kg,1.65 acre
+F00871,2024,Palasa,Improved,Y,67 kg,102 guntha
+F00872,2024,NUAGAON,Improved,N,107 kg,0.6 acre
+F00873,2024,tarapur,Improved,Y,67 kg,80 guntha
+F00874,2024,Rampur,Local,N,85 kg,2.325 acre
+F00875,2024,HARISHPUR,Local,N,27 kg,128 guntha
+F00876,2024,kalyanpur,Improved,Y,61 kg,21 guntha
+F00877,2024,sonepur,Improved,Y,74 kg,42 guntha
+F00878,2024,DHANPUR,Improved,N,64 kg,140 guntha
+F00879,2024,PALASA,Local,N,73 kg,42 guntha
+F00880,2024,sonepur,Improved,Y,47 kg,3.25 acre
+F00881,2024,GARHPADA,Improved,Y,36 kg,40 guntha
+F00882,2024,Amrapur,Local,Y,21 kg,1.4 acre
+F00883,2024,chandpur,Local,Y,40 kg,0.675 acre
+F00884,2024,MADHUPUR,Local,N,75 kg,1.975 acre
+F00885,2024,Tarapur,Local,Y,60 kg,0.75 acre
+F00886,2024,Lakhanpur,Local,Y,79 kg,73 guntha
+F00887,2024,NUAGAON,Local,N,61 kg,106 guntha
+F00888,2024, Lakhanpur,Local,Y,71 kg,59 guntha
+F00889,2024,AMRAPUR,Local,Y,46 kg,43 guntha
+F00890,2024,Uttarpada,Local,N,86 kg,3.975 acre
+F00891,2024,SONEPUR,Local,N,77 kg,117 guntha
+F00892,2024,Chandpur,Improved,Y,28 kg,1.325 acre
+F00893,2024,sonepur,Local,N,66 kg,66 guntha
+F00894,2024,Chandpur,Local,Y,41 kg,18 guntha
+F00895,2024,Sonepur,Local,N,60 kg,4.425 acre
+F00896,2024, Kalyanpur,Local,N,76 kg,93 guntha
+F00897,2024, Amrapur,Local,N,42 kg,4.025 acre
+F00898,2024,Jamunali,Local,N,80 kg,76 guntha
+F00899,2024,Dhanpur,Improved,Y,64 kg,33 guntha
+F00900,2024,UTTARPADA,Improved,N,49 kg,39 guntha
+F00901,2024,dhanpur,Local,Y,132 kg,2.475 acre
+F00902,2024,Dhanpur,Improved,N,114 kg,2.775 acre
+F00903,2024,Lakhanpur,Local,Y,82 kg,39 guntha
+F00904,2024,madhupur,Local,N,74 kg,0.675 acre
+F00905,2024,nuagaon,Improved,N,50 kg,2.425 acre
+F00906,2024,BELGAON,Local,N,103 kg,27 guntha
+F00907,2024,Dhanpur,Local,N,67 kg,76 guntha
+F00908,2024,UTTARPADA,Local,N,66 kg,43 guntha
+F00909,2024, Kalyanpur,Local,N,66 kg,1.025 acre
+F00910,2024,sonepur,Local,Y,83 kg,0.675 acre
+F00911,2024,DHANPUR,Improved,N,62 kg,18 guntha
+F00912,2024,rampur,Local,N,107 kg,29 guntha
+F00913,2024,Tarapur,Local,N,28 kg,124 guntha
+F00914,2024,sonepur,Local,N,57 kg,54 guntha
+F00915,2024,Jamunali,Local,Y,52 kg,1.4 acre
+F00916,2024,amrapur,Improved,N,74 kg,2.575 acre
+F00917,2024,Harishpur,Local,Y,46 kg,1.925 acre
+F00918,2024,JAMUNALI,Local,N,71 kg,87 guntha
+F00919,2024,Uttarpada,Improved,N,77 kg,145 guntha
+F00920,2024,Rampur,Local,N,3 kg,1.325 acre
+F00921,2024,Rampur,Local,Y,25 kg,34 guntha
+F00922,2024,BELGAON,Local,Y,62 kg,54 guntha
+F00923,2024,Harishpur,Improved,N,70 kg,74 guntha
+F00924,2024,Nuagaon,Local,Y,89 kg,79 guntha
+F00925,2024, Madhupur,Local,N,57 kg,3.75 acre
+F00926,2024,tarapur,Improved,N,77 kg,42 guntha
+F00927,2024,Jamunali,Improved,N,50 kg,54 guntha
+F00928,2024,Uttarpada,Local,N,80 kg,2.925 acre
+F00929,2024,TARAPUR,Local,Y,20 kg,37 guntha
+F00930,2024,Belgaon,Improved,N,85 kg,1.925 acre
+F00931,2024, Amrapur,Local,N,55 kg,1.9 acre
+F00932,2024,palasa,Improved,Y,47 kg,2.45 acre
+F00933,2024,MADHUPUR,Improved,Y,58 kg,51 guntha
+F00934,2024,rampur,Local,Y,90 kg,2.65 acre
+F00935,2024,Jamunali,Improved,N,49 kg,155 guntha
+F00936,2024,Harishpur,Local,N,75 kg,20 guntha
+F00937,2024, Nuagaon,Improved,N,47 kg,65 guntha
+F00938,2024, Dhanpur,Improved,N,32 kg,53 guntha
+F00939,2024,Dhanpur,Improved,Y,70 kg,2.275 acre
+F00940,2024, Harishpur,Local,Y,33 kg,55 guntha
+F00941,2024, Madhupur,Local,N,95 kg,1.425 acre
+F00942,2024,madhupur,Improved,Y,96 kg,3.675 acre
+F00943,2024,HARISHPUR,Improved,N,29 kg,22 guntha
+F00944,2024,Kalyanpur,Improved,Y,1 kg,2.9 acre
+F00945,2024,Nuagaon,Local,N,52 kg,60 guntha
+F00945,2024,Nuagaon,Local,N,52 kg,60 guntha
+F00946,2024, Harishpur,Local,N,58 kg,0.825 acre
+F00947,2024, Harishpur,Local,Y,88 kg,26 guntha
+F00948,2024, Nuagaon,Improved,N,42 kg,3.55 acre
+F00949,2024,sonepur,Local,Y,32 kg,2 acre
+F00950,2024,NUAGAON,Improved,N,83 kg,71 guntha
+F00951,2024,Garhpada,Local,Y,90 kg,157 guntha
+F00952,2024,PALASA,Local,N,26 kg,0.85 acre
+F00953,2024,nuagaon,Local,Y,38 kg,166 guntha
+F00954,2024,madhupur,Improved,Y,74 kg,3.4 acre
+F00955,2024,Amrapur,Improved,Y,54 kg,104 guntha
+F00956,2024,GARHPADA,Local,Y,30 kg,2.225 acre
+F00957,2024, Madhupur,Local,N,102 kg,0.65 acre
+F00958,2024,Chandpur,Improved,Y,42 kg,1.725 acre
+F00959,2024,Belgaon,Local,N,11 kg,1.3 acre
+F00960,2024,lakhanpur,Improved,Y,99 kg,79 guntha
+F00961,2024,amrapur,Improved,N,97 kg,1.975 acre
+F00961,2024,AMRAPUR,Improved,N,97 kg,1.975 acre
+F00962,2024, Sonepur,Improved,Y,70 kg,1.975 acre
+F00963,2024, Belgaon,Local,Y,79 kg,1.475 acre
+F00964,2024,BELGAON,Local,N,90 kg,0.725 acre
+F00965,2024,Nuagaon,Improved,N,68 kg,32 guntha
+F00966,2024,tarapur,Improved,Y,18 kg,66 guntha
+F00967,2024,Uttarpada,Improved,N,38 kg,80 guntha
+F00968,2024,Nuagaon,Local,N,53 kg,1.8 acre
+F00969,2024,Nuagaon,Improved,N,33 kg,70 guntha
+F00970,2024,UTTARPADA,Local,N,92 kg,3.05 acre
+F00971,2024,garhpada,Improved,N,40 kg,90 guntha
+F00972,2024, Uttarpada,Local,Y,51 kg,3.575 acre
+F00973,2024, Sonepur,Local,Y,64 kg,4.1 acre
+F00974,2024,uttarpada,Improved,N,60 kg,1.55 acre
+F00975,2024,CHANDPUR,Local,N,52 kg,1.625 acre
+F00976,2024,MADHUPUR,Local,Y,16 kg,28 guntha
+F00977,2024,Sonepur,Local,Y,47 kg,1.7 acre
+F00978,2024,SONEPUR,Local,Y,83 kg,22 guntha
+F00979,2024,CHANDPUR,Local,Y,35 kg,39 guntha
+F00980,2024,Belgaon,Local,N,56 kg,171 guntha
+F00981,2024,Palasa,Local,Y,75 kg,1.75 acre
+F00982,2024,Dhanpur,Improved,N,47 kg,45 guntha
+F00983,2024,Palasa,Improved,N,65 kg,65 guntha
+F00984,2024,Jamunali,Improved,Y,104 kg,73 guntha
+F00985,2024,CHANDPUR,Local,Y,70 kg,1.15 acre
+F00986,2024,chandpur,Improved,N,57 kg,176 guntha
+F00987,2024,Tarapur,Improved,Y,29 kg,70 guntha
+F00988,2024,harishpur,Local,Y,95 kg,2.5 acre
+F00989,2024,Lakhanpur,Improved,Y,96 kg,3.9 acre
+F00990,2024,MADHUPUR,Improved,N,44 kg,3.575 acre
+F00991,2024,Lakhanpur,Local,Y,6 kg,58 guntha
+F00992,2024, Chandpur,Local,Y,11 kg,26 guntha
+F00993,2024,Uttarpada,Local,Y,56 kg,60 guntha
+F00994,2024,uttarpada,Local,N,31 kg,4.475 acre
+F00995,2024,Madhupur,Local,N,61 kg,60 guntha
+F00996,2024,DHANPUR,Improved,Y,44 kg,90 guntha
+F00997,2024,Jamunali,Local,Y,54 kg,36 guntha
+F00998,2024,Uttarpada,Local,Y,77 kg,1.05 acre
+F00999,2024,Jamunali,Improved,N,98 kg,25 guntha
+F01000,2024, Palasa,Improved,N,43 kg,120 guntha
+F01001,2024,Belgaon,Improved,N,69 kg,76 guntha
+F01002,2024,Garhpada,Local,N,63 kg,2.025 acre
+F01003,2024,kalyanpur,Improved,Y,74 kg,1.05 acre
+F01004,2024,LAKHANPUR,Improved,N,108 kg,1.05 acre
+F01005,2024,palasa,Improved,Y,37 kg,1.625 acre
+F01006,2024,Jamunali,Improved,N,78 kg,1.225 acre
+F01007,2024,Sonepur,Local,Y,76 kg,40 guntha
+F01008,2024,chandpur,Local,N,18 kg,137 guntha
+F01009,2024, Tarapur,Local,Y,70 kg,2.575 acre
+F01010,2024,Amrapur,Improved,N,28 kg,1.025 acre
+F01011,2024,amrapur,Local,N,77 kg,1.525 acre
+F01012,2024,Kalyanpur,Local,Y,60 kg,34 guntha
+F01013,2024,Kalyanpur,Local,Y,32 kg,0.725 acre
+F01014,2024,Nuagaon,Improved,N,12 kg,2.325 acre
+F01015,2024,DHANPUR,Improved,Y,61 kg,70 guntha
+F01016,2024, Chandpur,Improved,N,116 kg,1.075 acre
+F01017,2024,BELGAON,Local,Y,56 kg,17 guntha
+F01018,2024, Kalyanpur,Improved,Y,33 kg,3.45 acre
+F01019,2024,DHANPUR,Improved,N,80 kg,1 acre
+F01020,2024,garhpada,Local,N,35 kg,1.375 acre
+F01021,2024,Tarapur,Local,Y,42 kg,0.925 acre
+F01022,2024, Palasa,Local,Y,65 kg,67 guntha
+F01023,2024,DHANPUR,Local,N,28 kg,101 guntha
+F01024,2024,Nuagaon,Local,Y,23 kg,77 guntha
+F01025,2024,Tarapur,Local,N,49 kg,3.5 acre
+F01026,2024,DHANPUR,Improved,N,27 kg,1.05 acre
+F01027,2024,KALYANPUR,Local,Y,48 kg,1.3 acre
+F01028,2024, Chandpur,Local,Y,31 kg,2.225 acre
+F01029,2024,palasa,Local,Y,97 kg,66 guntha
+F01030,2024,Madhupur,Improved,Y,63 kg,1.2 acre
+F01031,2024,Lakhanpur,Local,Y,24 kg,1.675 acre
+F01032,2024,Chandpur,Improved,N,37 kg,3.25 acre
+F01033,2024,Chandpur,Local,Y,94 kg,0.525 acre
+F01034,2024,KALYANPUR,Improved,Y,90 kg,40 guntha
+F01035,2024,harishpur,Improved,Y,46 kg,2.325 acre
+F01035,2024,HARISHPUR,Improved,Y,46 kg,93 guntha
+F01036,2024,Sonepur,Local,Y,37 kg,1.775 acre
+F01037,2024,Jamunali,Local,N,98 kg,1.975 acre
+F01038,2024,Harishpur,Local,N,63 kg,47 guntha
+F01039,2024,Belgaon,Improved,Y,45 kg,1.175 acre
+F01040,2024,Rampur,Improved,N,61 kg,0.825 acre
+F01041,2024,garhpada,Local,N,93 kg,3.5 acre
+F01042,2024, Garhpada,Improved,N,88 kg,1.9 acre
+F01043,2024,Dhanpur,Improved,Y,41 kg,21 guntha
+F01044,2024, Jamunali,Improved,Y,92 kg,49 guntha
+F01045,2024,Harishpur,Improved,N,73 kg,167 guntha
+F01046,2024,Lakhanpur,Improved,N,78 kg,1.275 acre
+F01047,2024,PALASA,Improved,Y,68 kg,0.925 acre
+F01048,2024,sonepur,Local,Y,33 kg,0.9 acre
+F01049,2024,Madhupur,Improved,Y,59 kg,18 guntha
+F01050,2024,belgaon,Improved,Y,45 kg,4.45 acre
+F01051,2024,Sonepur,Local,Y,78 kg,37 guntha
+F01052,2024,Sonepur,Local,Y,42 kg,0.675 acre
+F01053,2024,Belgaon,Local,Y,59 kg,126 guntha
+F01054,2024,Uttarpada,Improved,N,87 kg,63 guntha
+F01055,2024,CHANDPUR,Improved,Y,65 kg,2.575 acre
+F01056,2024,lakhanpur,Local,Y,28 kg,0.5 acre
+F01057,2024,garhpada,Local,Y,40 kg,0.45 acre
+F01058,2024, Palasa,Local,N,29 kg,81 guntha
+F01059,2024,Uttarpada,Local,N,78 kg,49 guntha
+F01060,2024,BELGAON,Local,Y,27 kg,2.9 acre
+F01061,2024, Sonepur,Local,N,88 kg,4.275 acre
+F01062,2024,Rampur,Local,Y,48 kg,1.1 acre
+F01063,2024,DHANPUR,Improved,Y,40 kg,153 guntha
+F01064,2024,Uttarpada,Local,Y,71 kg,3.375 acre
+F01065,2024,Lakhanpur,Improved,N,58 kg,76 guntha
+F01066,2024,Nuagaon,Improved,Y,92 kg,46 guntha
+F01067,2024,Madhupur,Improved,N,69 kg,1.95 acre
+F01068,2024,Belgaon,Improved,N,66 kg,79 guntha
+F01069,2024, Amrapur,Improved,Y,111 kg,84 guntha
+F01070,2024, Kalyanpur,Improved,Y,68 kg,1.7 acre
+F01071,2024, Rampur,Improved,N,54 kg,1.95 acre
+F01072,2024, Amrapur,Improved,Y,61 kg,17 guntha
+F01073,2024,Uttarpada,Local,Y,83 kg,27 guntha
+F01074,2024, Uttarpada,Improved,N,83 kg,69 guntha
+F01075,2024,LAKHANPUR,Improved,Y,47 kg,4.45 acre
+F01076,2024, Rampur,Local,Y,51 kg,1.7 acre
+F01077,2024,Amrapur,Improved,Y,143 kg,77 guntha
+F01078,2024,JAMUNALI,Improved,N,137 kg,20 guntha
+F01079,2024,lakhanpur,Improved,Y,113 kg,83 guntha
+F01080,2024, Harishpur,Local,Y,100 kg,2.675 acre
+F01081,2024,madhupur,Improved,N,108 kg,98 guntha
+F01082,2024,Uttarpada,Improved,Y,62 kg,0.95 acre
+F01083,2024,Uttarpada,Improved,N,112 kg,90 guntha
+F01084,2024,Dhanpur,Local,Y,74 kg,145 guntha
+F01085,2024,Kalyanpur,Improved,Y,38 kg,42 guntha
+F01086,2024, Chandpur,Improved,Y,48 kg,179 guntha
+F01087,2024,Garhpada,Local,N,53 kg,63 guntha
+F01088,2024,Chandpur,Local,N,13 kg,2.975 acre
+F01089,2024, Amrapur,Local,Y,100 kg,98 guntha
+F01090,2024, Chandpur,Improved,N,55 kg,0.55 acre
+F01091,2024,garhpada,Local,N,31 kg,0.725 acre
+F01092,2024,Belgaon,Improved,Y,80 kg,0.8 acre
+F01093,2024, Lakhanpur,Local,Y,60 kg,28 guntha
+F01094,2024,Chandpur,Local,N,95 kg,78 guntha
+F01094,2024,Chandpur,Local,N,95 kg,1.95 acre
+F01095,2024,palasa,Improved,N,23 kg,4 acre
+F01096,2024,palasa,Local,N,67 kg,42 guntha
+F01097,2024,Kalyanpur,Improved,Y,59 kg,79 guntha
+F01098,2024, Garhpada,Improved,N,53 kg,0.5 acre
+F01099,2024, Amrapur,Local,Y,110 kg,2.925 acre
+F01100,2024, Palasa,Improved,N,60 kg,78 guntha
+F01101,2024,lakhanpur,Local,Y,29 kg,4.025 acre
+F01102,2024,SONEPUR,Local,Y,75 kg,58 guntha
+F01103,2024,rampur,Local,N,56 kg,150 guntha
+F01104,2024,Dhanpur,Improved,Y,73 kg,40 guntha
+F01105,2024,palasa,Improved,N,82 kg,1.875 acre
+F01106,2024,Garhpada,Local,Y,105 kg,36 guntha
+F01107,2024,chandpur,Improved,N,49 kg,39 guntha
+F01108,2024, Belgaon,Improved,N,37 kg,3.325 acre
+F01109,2024,BELGAON,Improved,Y,77 kg,2.45 acre
+F01110,2024,Amrapur,Local,N,56 kg,27 guntha
+F01111,2024,HARISHPUR,Improved,N,11 kg,4.275 acre
+F01112,2024,Palasa,Improved,Y,21 kg,156 guntha
+F01113,2024,tarapur,Improved,Y,43 kg,2.25 acre
+F01114,2024,BELGAON,Local,Y,23 kg,1.7 acre
+F01115,2024,garhpada,Local,N,46 kg,1.5 acre
+F01116,2024, Harishpur,Local,N,64 kg,144 guntha
+F01117,2024,Uttarpada,Improved,Y,54 kg,73 guntha
+F01118,2024,Belgaon,Local,Y,43 kg,1.15 acre
+F01119,2024, Sonepur,Local,Y,112 kg,67 guntha
+F01120,2024, Belgaon,Local,N,55 kg,1.625 acre
+F01121,2024, Tarapur,Improved,Y,111 kg,0.95 acre
+F01122,2024,PALASA,Local,N,56 kg,0.5 acre
+F01123,2024, Madhupur,Improved,N,59 kg,58 guntha
+F01124,2024,harishpur,Improved,Y,89 kg,20 guntha
+F01124,2024,Harishpur,Improved,Y,89 kg,20 guntha
+F01125,2024, Jamunali,Improved,Y,106 kg,1.625 acre
+F01126,2024,Sonepur,Local,Y,97 kg,1.15 acre
+F01127,2024,Dhanpur,Improved,N,13 kg,23 guntha
+F01128,2024,palasa,Local,N,101 kg,3.95 acre
+F01129,2024,lakhanpur,Local,N,57 kg,1.1 acre
+F01130,2024,chandpur,Improved,N,17 kg,2.6 acre
+F01131,2024,Sonepur,Local,N,81 kg,107 guntha
+F01132,2024,Lakhanpur,Local,N,65 kg,75 guntha
+F01133,2024,Palasa,Local,N,47 kg,75 guntha
+F01134,2024,Uttarpada,Improved,N,79 kg,84 guntha
+F01135,2024, Lakhanpur,Improved,N,46 kg,0.7 acre
+F01136,2024,jamunali,Improved,Y,71 kg,2.55 acre
+F01137,2024,Harishpur,Local,N,68 kg,1.825 acre
+F01138,2024,amrapur,Local,N,35 kg,52 guntha
+F01139,2024,Kalyanpur,Local,Y,103 kg,1.475 acre
+F01140,2024,dhanpur,Local,Y,109 kg,41 guntha
+F01141,2024,Kalyanpur,Improved,N,82 kg,138 guntha
+F01142,2024,Tarapur,Improved,N,55 kg,3.5 acre
+F01143,2024, Uttarpada,Improved,Y,35 kg,4.25 acre
+F01144,2024,belgaon,Local,Y,76 kg,1.025 acre
+F01145,2024,Belgaon,Improved,N,109 kg,101 guntha
+F01146,2024,Uttarpada,Improved,N,20 kg,0.725 acre
+F01147,2024,Uttarpada,Local,Y,27 kg,47 guntha
+F01148,2024, Madhupur,Improved,N,46 kg,1.85 acre
+F01149,2024,Jamunali,Local,N,8 kg,0.575 acre
+F01150,2024,Kalyanpur,Local,N,41 kg,1.175 acre
+F01151,2024,jamunali,Local,Y,52 kg,3.2 acre
+F01152,2024,PALASA,Local,N,21 kg,152 guntha
+F01153,2024, Rampur,Improved,Y,72 kg,1.55 acre
+F01154,2024, Kalyanpur,Local,N,55 kg,3.75 acre
+F01155,2024, Uttarpada,Local,N,74 kg,46 guntha
+F01155,2024, Uttarpada,Local,N,74 kg,46 guntha
+F01156,2024,LAKHANPUR,Improved,Y,22 kg,0 guntha
+F01157,2024, Chandpur,Local,Y,81 kg,2.3 acre
+F01158,2024,chandpur,Improved,Y,47 kg,4.025 acre
+F01159,2024,JAMUNALI,Improved,Y,42 kg,61 guntha
+F01160,2024,sonepur,Local,N,56 kg,0.9 acre
+F01161,2024,CHANDPUR,Local,N,79 kg,3.525 acre
+F01162,2024,tarapur,Improved,Y,29 kg,1.725 acre
+F01163,2024,Kalyanpur,Local,Y,11 kg,1.175 acre
+F01164,2024,harishpur,Improved,N,97 kg,149 guntha
+F01165,2024,Garhpada,Improved,N,68 kg,138 guntha
+F01166,2024,Uttarpada,Improved,Y,55 kg,0.75 acre
+F01167,2024,Uttarpada,Improved,Y,53 kg,4.4 acre
+F01168,2024,Nuagaon,Local,N,36 kg,26 guntha
+F01169,2024,UTTARPADA,Improved,N,56 kg,72 guntha
+F01170,2024,amrapur,Improved,Y,105 kg,3.15 acre
+F01171,2024,Belgaon,Local,N,40 kg,61 guntha
+F01172,2024,TARAPUR,Local,Y,48 kg,3.625 acre
+F01173,2024,Harishpur,Local,N,69 kg,74 guntha
+F01174,2024, Belgaon,Local,N,67 kg,4.5 acre
+F01175,2024,Jamunali,Local,N,35 kg,3.2 acre
+F01176,2024,lakhanpur,Improved,N,73 kg,2.2 acre
+F01177,2024,UTTARPADA,Improved,Y,67 kg,59 guntha
+F01178,2024,Jamunali,Local,N,47 kg,3.175 acre
+F01179,2024,Palasa,Local,N,44 kg,2.45 acre
+F01180,2024, Kalyanpur,Local,Y,33 kg,168 guntha
+F01181,2024,sonepur,Improved,Y,42 kg,94 guntha
+F01182,2024, Kalyanpur,Local,Y,102 kg,59 guntha
+F01183,2024,rampur,Local,N,60 kg,3.575 acre
+F01184,2024,JAMUNALI,Improved,N,59 kg,2.85 acre
+F01185,2024,Sonepur,Improved,N,76 kg,1.3 acre
+F01185,2024, Sonepur,Improved,N,76 kg,52 guntha
+F01186,2024,jamunali,Local,Y,6 kg,0.575 acre
+F01187,2024,madhupur,Local,Y,16 kg,3.3 acre
+F01188,2024,kalyanpur,Local,N,66 kg,0.95 acre
+F01189,2024,Chandpur,Improved,Y,53 kg,1.975 acre
+F01190,2024,chandpur,Local,N,9 kg,52 guntha
+F01191,2024, Garhpada,Local,Y,81 kg,3.4 acre
+F01192,2024,Palasa,Local,N,77 kg,66 guntha
+F01193,2024,Sonepur,Improved,Y,112 kg,0.4 acre
+F01194,2024,garhpada,Improved,N,70 kg,94 guntha
+F01195,2024,belgaon,Improved,Y,61 kg,4.35 acre
+F01196,2024, Belgaon,Local,N,53 kg,1.075 acre
+F01197,2024,chandpur,Improved,Y,54 kg,2.075 acre
+F01198,2024,CHANDPUR,Improved,N,25 kg,27 guntha
+F01199,2024,garhpada,Improved,Y,59 kg,57 guntha
+F01199,2024,garhpada,Improved,Y,59 kg,1.425 acre
+F01200,2024,Garhpada,Improved,Y,67 kg,127 guntha
+F01201,2024,amrapur,Improved,N,69 kg,133 guntha
+F01202,2024,Garhpada,Improved,Y,57 kg,0.55 acre
+F01203,2024, Kalyanpur,Improved,N,84 kg,0.75 acre
+F01204,2024,Chandpur,Improved,Y,141 kg,46 guntha
+F01205,2024,Belgaon,Improved,Y,48 kg,0.675 acre
+F01206,2024,Dhanpur,Local,Y,70 kg,1.35 acre
+F01207,2024,palasa,Improved,Y,67 kg,32 guntha
+F01208,2024,Lakhanpur,Improved,Y,38 kg,1.75 acre
+F01209,2024, Lakhanpur,Local,Y,56 kg,4.4 acre
+F01210,2024,Nuagaon,Local,N,44 kg,51 guntha
+F01211,2024, Rampur,Local,N,48 kg,3.4 acre
+F01212,2024, Palasa,Local,N,71 kg,38 guntha
+F01213,2024, Rampur,Improved,Y,74 kg,23 guntha
+F01214,2024, Uttarpada,Improved,Y,90 kg,2.3 acre
+F01215,2024,TARAPUR,Improved,Y,110 kg,1.1 acre
+F01216,2024, Palasa,Local,Y,70 kg,56 guntha
+F01217,2024,Tarapur,Local,Y,71 kg,2.85 acre
+F01218,2024,Tarapur,Improved,Y,81 kg,62 guntha
+F01219,2024,Palasa,Improved,Y,84 kg,0.85 acre
+F01220,2024,amrapur,Local,Y,0 kg,1.45 acre
+F01221,2024,belgaon,Improved,N,28 kg,52 guntha
+F01222,2024,Rampur,Improved,N,41 kg,4.45 acre
+F01223,2024, Unlisted 81,Local,Y,81 kg,39 guntha
+F01224,2024,chandpur,Local,N,73 kg,1.225 acre
+F01225,2024,Jamunali,Local,Y,28 kg,1.05 acre
+F01226,2024,Kalyanpur,Local,N,103 kg,1.5 acre
+F01227,2024,JAMUNALI,Local,Y,61 kg,2.875 acre
+F01228,2024,Palasa,Local,Y,79 kg,1.1 acre
+F01229,2024,Chandpur,Improved,Y,6 kg,69 guntha
+F01230,2024,Sonepur,Improved,N,50 kg,1.2 acre
+F01231,2025, Belgaon,Improved,Y,63 kg,0.675 acre
+F01232,2025,palasa,Local,Y,54 kg,21 guntha
+F01233,2025,SONEPUR,Improved,N,89 kg,4.125 acre
+F01234,2025,Lakhanpur,Local,Y,58 kg,0.45 acre
+F01235,2025,Dhanpur,Improved,N,72 kg,95 guntha
+F01236,2025,Belgaon,Improved,N,39 kg,150 guntha
+F01237,2025,Garhpada,Local,Y,2 kg,3.9 acre
+F01237,2025,GARHPADA,Local,Y,2 kg,3.9 acre
+F01238,2025,belgaon,Improved,N,30 kg,69 guntha
+F01239,2025,Garhpada,Improved,Y,50 kg,1.8 acre
+F01240,2025,dhanpur,Improved,N,64 kg,2.875 acre
+F01241,2025, Kalyanpur,Improved,N,40 kg,1.225 acre
+F01242,2025,Belgaon,Improved,N,94 kg,2.8 acre
+F01243,2025,Chandpur,Improved,Y,74 kg,1.625 acre
+F01244,2025,Belgaon,Improved,Y,30 kg,1.75 acre
+F01245,2025,Uttarpada,Local,Y,52 kg,22 guntha
+F01246,2025,Uttarpada,Improved,Y,74 kg,148 guntha
+F01247,2025,madhupur,Improved,Y,65 kg,1.575 acre
+F01248,2025,TARAPUR,Improved,N,59 kg,63 guntha
+F01249,2025,Harishpur,Improved,Y,39 kg,-17 guntha
+F01250,2025,Lakhanpur,Improved,N,66 kg,65 guntha
+F01251,2025,GARHPADA,Improved,Y,36 kg,1.1 acre
+F01252,2025,uttarpada,Improved,N,45 kg,160 guntha
+F01253,2025,tarapur,Improved,Y,88 kg,21 guntha
+F01254,2025,Sonepur,Improved,N,66 kg,81 guntha
+F01255,2025,RAMPUR,Improved,N,43 kg,21 guntha
+F01256,2025,LAKHANPUR,Improved,Y,85 kg,3.35 acre
+F01257,2025,Lakhanpur,Local,N,53 kg,4.2 acre
+F01258,2025,Kalyanpur,Local,N,66 kg,25 guntha
+F01259,2025,nuagaon,Improved,Y,38 kg,71 guntha
+F01260,2025, Garhpada,Local,Y,75 kg,4.35 acre
+F01261,2025, Harishpur,Improved,N,65 kg,4.25 acre
+F01262,2025, Amrapur,Improved,N,79 kg,73 guntha
+F01263,2025,UTTARPADA,Improved,Y,54 kg,82 guntha
+F01264,2025,SONEPUR,Improved,N,80 kg,68 guntha
+F01265,2025,madhupur,Improved,Y,79 kg,4.45 acre
+F01266,2025,jamunali,Local,Y,33 kg,34 guntha
+F01267,2025,madhupur,Local,N,93 kg,22 guntha
+F01268,2025,HARISHPUR,Improved,N,69 kg,44 guntha
+F01269,2025,kalyanpur,Improved,N,35 kg,43 guntha
+F01270,2025,AMRAPUR,Improved,N,66 kg,2.225 acre
+F01271,2025,GARHPADA,Local,N,71 kg,4.125 acre
+F01272,2025,Garhpada,Local,N,90 kg,1.475 acre
+F01273,2025,NUAGAON,Local,N,67 kg,1.4 acre
+F01274,2025,uttarpada,Improved,N,77 kg,56 guntha
+F01275,2025,dhanpur,Improved,N,95 kg,67 guntha
+F01276,2025,Madhupur,Improved,Y,99 kg,1.775 acre
+F01277,2025, Nuagaon,Improved,N,45 kg,1.775 acre
+F01278,2025,tarapur,Improved,Y,78 kg,23 guntha
+F01279,2025,rampur,Local,N,63 kg,1.075 acre
+F01280,2025,MADHUPUR,Local,Y,75 kg,4.425 acre
+F01281,2025,Belgaon,Improved,Y,91 kg,0.55 acre
+F01282,2025,Lakhanpur,Local,Y,60 kg,0.4 acre
+F01282,2025,Lakhanpur,Local,Y,60 kg,16 guntha
+F01283,2025, Nuagaon,Improved,Y,84 kg,4.45 acre
+F01284,2025, Harishpur,Improved,Y,43 kg,44 guntha
+F01285,2025,Amrapur,Local,N,81 kg,1.725 acre
+F01286,2025,Chandpur,Improved,N,63 kg,114 guntha
+F01286,2025, Chandpur,Improved,N,63 kg,2.85 acre
+F01287,2025, Lakhanpur,Improved,Y,35 kg,47 guntha
+F01288,2025,CHANDPUR,Local,Y,66 kg,1.925 acre
+F01289,2025,Garhpada,Local,Y,67 kg,3.075 acre
+F01290,2025,Rampur,Improved,Y,40 kg,1.6 acre
+F01291,2025,MADHUPUR,Improved,Y,91 kg,41 guntha
+F01292,2025,amrapur,Improved,N,71 kg,40 guntha
+F01293,2025,Harishpur,Local,Y,78 kg,1.05 acre
+F01294,2025,Sonepur,Improved,Y,96 kg,3.975 acre
+F01295,2025, Nuagaon,Local,N,51 kg,47 guntha
+F01296,2025,Jamunali,Local,N,47 kg,25 guntha
+F01297,2025, Sonepur,Improved,Y,56 kg,1.5 acre
+F01298,2025,Garhpada,Improved,N,97 kg,45 guntha
+F01299,2025, Belgaon,Improved,N,27 kg,1.725 acre
+F01300,2025,rampur,Local,N,61 kg,1.925 acre
+F01301,2025,Chandpur,Local,N,94 kg,2.6 acre
+F01302,2025, Kalyanpur,Local,Y,119 kg,66 guntha
+F01303,2025,belgaon,Improved,Y,48 kg,64 guntha
+F01304,2025, Tarapur,Improved,N,67 kg,1.525 acre
+F01305,2025,Tarapur,Improved,Y,52 kg,0.65 acre
+F01306,2025,Garhpada,Improved,Y,76 kg,79 guntha
+F01307,2025, Lakhanpur,Local,Y,46 kg,4.4 acre
+F01308,2025,Palasa,Improved,Y,64 kg,24 guntha
+F01309,2025, Uttarpada,Local,Y,42 kg,73 guntha
+F01310,2025,Uttarpada,Improved,N,66 kg,2.725 acre
+F01311,2025,garhpada,Improved,Y,55 kg,87 guntha
+F01312,2025, Palasa,Local,N,94 kg,35 guntha
+F01313,2025,Uttarpada,Improved,N,76 kg,2.3 acre
+F01314,2025,dhanpur,Improved,N,92 kg,0.9 acre
+F01315,2025,rampur,Local,Y,44 kg,2.45 acre
+F01316,2025,RAMPUR,Local,Y,74 kg,127 guntha
+F01317,2025,Lakhanpur,Improved,Y,65 kg,0.825 acre
+F01318,2025,PALASA,Improved,Y,65 kg,175 guntha
+F01319,2025,Chandpur,Improved,N,62 kg,1.075 acre
+F01320,2025,chandpur,Improved,Y,68 kg,103 guntha
+F01321,2025,Lakhanpur,Local,Y,61 kg,33 guntha
+F01322,2025,UTTARPADA,Improved,N,53 kg,1.95 acre
+F01323,2025, Madhupur,Local,N,15 kg,0.85 acre
+F01324,2025,sonepur,Local,Y,82 kg,3.575 acre
+F01325,2025,Rampur,Local,Y,74 kg,0.65 acre
+F01326,2025,uttarpada,Local,Y,53 kg,60 guntha
+F01327,2025,Dhanpur,Improved,N,63 kg,26 guntha
+F01328,2025, Harishpur,Local,N,61 kg,4.5 acre
+F01329,2025,Sonepur,Local,Y,68 kg,157 guntha
+F01330,2025,Tarapur,Improved,N,53 kg,1.625 acre
+F01331,2025,lakhanpur,Local,Y,66 kg,20 guntha
+F01332,2025,GARHPADA,Improved,N,55 kg,53 guntha
+F01333,2025,Palasa,Improved,N,27 kg,99 guntha
+F01334,2025,Madhupur,Local,N,90 kg,173 guntha
+F01335,2025, Lakhanpur,Improved,Y,56 kg,1.675 acre
+F01336,2025,AMRAPUR,Improved,N,48 kg,3.375 acre
+F01337,2025,MADHUPUR,Improved,Y,46 kg,3.275 acre
+F01338,2025,Madhupur,Improved,N,36 kg,73 guntha
+F01339,2025,Amrapur,Improved,Y,82 kg,1.5 acre
+F01340,2025,Lakhanpur,Local,N,115 kg,168 guntha
+F01341,2025,Rampur,Local,N,83 kg,84 guntha
+F01342,2025,Belgaon,Improved,Y,62 kg,60 guntha
+F01343,2025, Belgaon,Improved,Y,117 kg,72 guntha
+F01344,2025, Kalyanpur,Improved,N,32 kg,4.35 acre
+F01345,2025,TARAPUR,Improved,N,64 kg,139 guntha
+F01346,2025, Uttarpada,Local,Y,48 kg,151 guntha
+F01347,2025,UTTARPADA,Improved,N,15 kg,125 guntha
+F01348,2025,DHANPUR,Local,N,47 kg,1.6 acre
+F01349,2025,Kalyanpur,Local,Y,67 kg,0.475 acre
+F01350,2025,DHANPUR,Improved,Y,95 kg,1.45 acre
+F01351,2025,Rampur,Improved,N,36 kg,2.3 acre
+F01352,2025,Madhupur,Improved,Y,62 kg,0.975 acre
+F01352,2025,madhupur,Improved,Y,62 kg,0.975 acre
+F01353,2025,HARISHPUR,Local,N,72 kg,58 guntha
+F01354,2025,Sonepur,Improved,Y,20 kg,157 guntha
+F01355,2025,RAMPUR,Local,Y,113 kg,52 guntha
+F01356,2025,Jamunali,Local,Y,28 kg,63 guntha
+F01357,2025, Rampur,Improved,N,74 kg,83 guntha
+F01358,2025,kalyanpur,Improved,Y,53 kg,41 guntha
+F01359,2025,Palasa,Improved,N,22 kg,1.125 acre
+F01360,2025, Garhpada,Improved,N,101 kg,0.45 acre
+F01361,2025,sonepur,Improved,Y,79 kg,4.325 acre
+F01362,2025,Rampur,Improved,Y,75 kg,110 guntha
+F01363,2025,BELGAON,Improved,N,62 kg,1.525 acre
+F01364,2025, Rampur,Local,N,63 kg,1.425 acre
+F01365,2025,Jamunali,Improved,N,34 kg,1.125 acre
+F01366,2025,NUAGAON,Local,Y,67 kg,0.425 acre
+F01367,2025,Nuagaon,Local,Y,70 kg,99 guntha
+F01368,2025,kalyanpur,Improved,Y,112 kg,4.275 acre
+F01369,2025,Jamunali,Local,N,64 kg,25 guntha
+F01370,2025,Dhanpur,Improved,N,66 kg,2.825 acre
+F01371,2025, Belgaon,Improved,N,74 kg,142 guntha
+F01372,2025,DHANPUR,Improved,N,40 kg,1.775 acre
+F01373,2025,uttarpada,Local,Y,58 kg,4.075 acre
+F01374,2025,GARHPADA,Local,N,54 kg,45 guntha
+F01375,2025,Harishpur,Improved,Y,83 kg,2.5 acre
+F01376,2025,Madhupur,Local,Y,58 kg,4.475 acre
+F01377,2025,Belgaon,Local,Y,128 kg,2.55 acre
+F01378,2025,rampur,Improved,Y,105 kg,1.475 acre
+F01379,2025,KALYANPUR,Improved,N,69 kg,69 guntha
+F01380,2025,Belgaon,Improved,Y,82 kg,3.4 acre
+F01381,2025,Chandpur,Local,Y,41 kg,2.2 acre
+F01382,2025,Palasa,Improved,Y,45 kg,1.85 acre
+F01383,2025,dhanpur,Improved,N,17 kg,1.55 acre
+F01384,2025,Harishpur,Local,N,46 kg,2.925 acre
+F01385,2025, Sonepur,Improved,N,64 kg,3.9 acre
+F01386,2025,DHANPUR,Improved,Y,61 kg,44 guntha
+F01387,2025, Tarapur,Improved,N,56 kg,43 guntha
+F01388,2025,CHANDPUR,Local,Y,48 kg,2.65 acre
+F01389,2025,sonepur,Improved,N,70 kg,27 guntha
+F01390,2025,Garhpada,Local,Y,67 kg,63 guntha
+F01391,2025,LAKHANPUR,Improved,N,37 kg,77 guntha
+F01392,2025, Nuagaon,Improved,N,25 kg,32 guntha
+F01393,2025,Palasa,Local,Y,94 kg,83 guntha
+F01394,2025,MADHUPUR,Improved,Y,31 kg,70 guntha
+F01395,2025, Rampur,Local,Y,55 kg,3.775 acre
+F01396,2025,Sonepur,Improved,N,52 kg,3.7 acre
+F01397,2025,Chandpur,Improved,N,55 kg,1.475 acre
+F01398,2025, Tarapur,Improved,N,58 kg,1.375 acre
+F01399,2025, Dhanpur,Local,N,51 kg,3 acre
+F01400,2025,Garhpada,Local,Y,87 kg,1.625 acre
+F01401,2025,Uttarpada,Local,N,55 kg,1.275 acre
+F01402,2025, Jamunali,Local,N,16 kg,47 guntha
+F01403,2025,Nuagaon,Improved,N,87 kg,1.425 acre
+F01404,2025,Chandpur,Improved,Y,27 kg,138 guntha
+F01405,2025,chandpur,Improved,N,121 kg,0.8 acre
+F01406,2025,Dhanpur,Improved,Y,95 kg,0.85 acre
+F01407,2025,amrapur,Improved,N,38 kg,155 guntha
+F01408,2025,belgaon,Improved,N,64 kg,144 guntha
+F01409,2025,Nuagaon,Improved,Y,80 kg,76 guntha
+F01410,2025,Palasa,Local,N,69 kg,171 guntha
+F01411,2025,harishpur,Improved,Y,116 kg,1.675 acre
+F01412,2025,Tarapur,Improved,N,59 kg,0.8 acre
+F01413,2025,CHANDPUR,Improved,Y,84 kg,1.4 acre
+F01414,2025,Chandpur,Local,Y,71 kg,1.45 acre
+F01415,2025,uttarpada,Improved,N,83 kg,121 guntha
+F01416,2025,Nuagaon,Local,Y,93 kg,139 guntha
+F01417,2025,Jamunali,Improved,N,55 kg,28 guntha
+F01418,2025,Lakhanpur,Improved,N,51 kg,4.45 acre
+F01419,2025,Tarapur,Improved,N,130 kg,27 guntha
+F01420,2025,sonepur,Local,N,96 kg,1.025 acre
+F01421,2025,Tarapur,Improved,N,60 kg,1.65 acre
+F01422,2025,belgaon,Improved,N,43 kg,83 guntha
+F01423,2025,Rampur,Improved,Y,38 kg,3.15 acre
+F01424,2025,Amrapur,Improved,Y,54 kg,1.45 acre
+F01425,2025,Belgaon,Improved,N,63 kg,124 guntha
+F01426,2025,DHANPUR,Local,N,24 kg,68 guntha
+F01427,2025,Kalyanpur,Local,N,68 kg,1.45 acre
+F01428,2025, Chandpur,Local,Y,44 kg,59 guntha
+F01429,2025,palasa,Improved,Y,39 kg,167 guntha
+F01430,2025,dhanpur,Improved,Y,99 kg,127 guntha
+F01431,2025,Palasa,Improved,N,40 kg,163 guntha
+F01432,2025,Madhupur,Improved,Y,52 kg,147 guntha
+F01433,2025,Amrapur,Improved,Y,32 kg,1.425 acre
+F01434,2025,Rampur,Local,Y,2 kg,1.45 acre
+F01435,2025,RAMPUR,Local,Y,124 kg,76 guntha
+F01436,2025,tarapur,Improved,Y,79 kg,80 guntha
+F01437,2025,nuagaon,Improved,Y,46 kg,2.425 acre
+F01438,2025,SONEPUR,Local,Y,0 kg,171 guntha
+F01439,2025,BELGAON,Improved,Y,87 kg,2.025 acre
+F01440,2025,garhpada,Local,Y,84 kg,46 guntha
+F01441,2025,Jamunali,Local,Y,41 kg,2.1 acre
+F01442,2025,lakhanpur,Local,Y,70 kg,1.75 acre
+F01443,2025, Tarapur,Improved,N,83 kg,4.45 acre
+F01444,2025,BELGAON,Local,Y,66 kg,1.65 acre
+F01445,2025, Dhanpur,Local,N,30 kg,146 guntha
+F01446,2025, Sonepur,Improved,N,57 kg,1.75 acre
+F01447,2025,KALYANPUR,Local,Y,73 kg,3.5 acre
+F01448,2025, Nuagaon,Local,Y,47 kg,127 guntha
+F01449,2025,Nuagaon,Improved,Y,65 kg,57 guntha
+F01450,2025,Amrapur,Local,Y,81 kg,0.675 acre
+F01451,2025,UTTARPADA,Improved,N,64 kg,1.875 acre
+F01452,2025,Chandpur,Local,N,79 kg,2.75 acre
+F01453,2025,Jamunali,Local,Y,89 kg,125 guntha
+F01454,2025,TARAPUR,Improved,Y,58 kg,160 guntha
+F01455,2025,KALYANPUR,Local,N,30 kg,79 guntha
+F01456,2025,Kalyanpur,Local,N,51 kg,135 guntha
+F01457,2025,JAMUNALI,Improved,N,72 kg,45 guntha
+F01458,2025,harishpur,Local,Y,69 kg,77 guntha
+F01459,2025,Nuagaon,Improved,N,82 kg,55 guntha
+F01460,2025,belgaon,Improved,N,109 kg,42 guntha
+F01461,2025,Dhanpur,Local,N,61 kg,2.425 acre
+F01462,2025,lakhanpur,Local,Y,70 kg,168 guntha
+F01463,2025,Garhpada,Improved,N,102 kg,54 guntha
+F01464,2025,Tarapur,Local,N,71 kg,62 guntha
+F01465,2025, Kalyanpur,Improved,Y,102 kg,3.975 acre
+F01466,2025,Garhpada,Improved,N,55 kg,0.9 acre
+F01467,2025, Amrapur,Improved,N,48 kg,41 guntha
+F01468,2025, Kalyanpur,Local,N,90 kg,1.4 acre
+F01469,2025, Chandpur,Local,N,59 kg,1.7 acre
+F01470,2025,Nuagaon,Local,N,123 kg,52 guntha
+F01471,2025,Tarapur,Local,Y,82 kg,0.625 acre
+F01472,2025,Sonepur,Local,N,52 kg,135 guntha
+F01473,2025,Palasa,Improved,N,56 kg,50 guntha
+F01474,2025,jamunali,Improved,N,77 kg,119 guntha
+F01475,2025,chandpur,Improved,Y,80 kg,111 guntha
+F01476,2025,Amrapur,Local,N,86 kg,162 guntha
+F01477,2025,BELGAON,Local,N,50 kg,1.65 acre
+F01478,2025,lakhanpur,Improved,Y,62 kg,107 guntha
+F01478,2025, Lakhanpur,Improved,Y,62 kg,107 guntha
+F01479,2025,Chandpur,Local,Y,45 kg,49 guntha
+F01480,2025,Nuagaon,Local,Y,71 kg,136 guntha
+F01481,2025,Belgaon,Improved,N,61 kg,0.85 acre
+F01481,2025,Belgaon,Improved,N,61 kg,0.85 acre
+F01482,2025,Tarapur,Improved,N,58 kg,109 guntha
+F01483,2025,chandpur,Improved,Y,40 kg,46 guntha
+F01484,2025,Tarapur,Local,N,64 kg,1.025 acre
+F01485,2025, Madhupur,Local,N,83 kg,2.5 acre
+F01486,2025,dhanpur,Local,N,71 kg,1.575 acre
+F01487,2025,Sonepur,Improved,N,45 kg,1.7 acre
+F01488,2025,garhpada,Improved,Y,64 kg,73 guntha
+F01489,2025,JAMUNALI,Improved,Y,74 kg,133 guntha
+F01490,2025,kalyanpur,Improved,Y,66 kg,44 guntha
+F01491,2025,Amrapur,Improved,Y,79 kg,37 guntha
+F01492,2025,Palasa,Improved,Y,57 kg,0.775 acre
+F01493,2025,Jamunali,Improved,Y,65 kg,1.05 acre
+F01494,2025, Chandpur,Local,N,90 kg,27 guntha
+F01495,2025,Sonepur,Improved,Y,70 kg,98 guntha
+F01496,2025, Lakhanpur,Local,Y,77 kg,118 guntha
+F01497,2025,madhupur,Local,N,90 kg,1.4 acre
+F01498,2025,Nuagaon,Local,N,81 kg,69 guntha
+F01499,2025,MADHUPUR,Improved,N,64 kg,132 guntha
+F01500,2025,Tarapur,Local,Y,86 kg,56 guntha
+F01501,2025, Uttarpada,Improved,N,81 kg,1.8 acre
+F01502,2025,JAMUNALI,Local,N,58 kg,1.425 acre
+F01503,2025,RAMPUR,Improved,N,54 kg,3.125 acre
+F01504,2025,KALYANPUR,Improved,N,66 kg,129 guntha
+F01505,2025,palasa,Local,Y,88 kg,1.4 acre
+F01506,2025,Chandpur,Local,Y,21 kg,31 guntha
+F01507,2025, Garhpada,Improved,N,36 kg,20 guntha
+F01508,2025,madhupur,Local,N,24 kg,1.5 acre
+F01509,2025,Belgaon,Local,N,83 kg,2.8 acre
+F01510,2025,JAMUNALI,Improved,Y,29 kg,1.2 acre
+F01511,2025,Sonepur,Improved,N,59 kg,67 guntha
+F01512,2025, Sonepur,Improved,N,59 kg,67 guntha
+F01513,2025,Kalyanpur,Improved,Y,79 kg,100 guntha
+F01514,2025,Amrapur,Improved,Y,48 kg,29 guntha
+F01515,2025,Nuagaon,Local,Y,74 kg,65 guntha
+F01516,2025,madhupur,Improved,Y,56 kg,1.125 acre
+F01517,2025,MADHUPUR,Improved,Y,47 kg,131 guntha
+F01518,2025,Chandpur,Improved,Y,27 kg,1.275 acre
+F01519,2025, Amrapur,Local,N,54 kg,1.625 acre
+F01520,2025,Lakhanpur,Improved,Y,47 kg,46 guntha
+F01521,2025, Tarapur,Local,Y,55 kg,1.625 acre
+F01522,2025,MADHUPUR,Local,N,39 kg,39 guntha
+F01523,2025,Belgaon,Local,Y,69 kg,76 guntha
+F01524,2025,Jamunali,Improved,Y,65 kg,101 guntha
+F01525,2025,madhupur,Local,Y,89 kg,2.575 acre
+F01526,2025,Tarapur,Local,Y,35 kg,41 guntha
+F01527,2025,Kalyanpur,Local,N,84 kg,78 guntha
+F01528,2025, Tarapur,Improved,Y,81 kg,1.275 acre
+F01529,2025,Amrapur,Improved,N,59 kg,2.825 acre
+F01530,2025,palasa,Local,N,78 kg,4.125 acre
+F01531,2025,BELGAON,Improved,N,68 kg,117 guntha
+F01532,2025,Palasa,Local,N,48 kg,0.625 acre
+F01533,2025,Nuagaon,Improved,N,67 kg,3.875 acre
+F01534,2025,GARHPADA,Improved,Y,68 kg,1.1 acre
+F01535,2025,harishpur,Improved,N,44 kg,45 guntha
+F01536,2025,Amrapur,Improved,N,9 kg,0.725 acre
+F01537,2025,Garhpada,Improved,Y,61 kg,134 guntha
+F01538,2025, Tarapur,Local,N,57 kg,1.15 acre
+F01539,2025,lakhanpur,Improved,N,54 kg,41 guntha
+F01540,2025,amrapur,Improved,Y,49 kg,178 guntha
+F01541,2025,Uttarpada,Local,N,68 kg,47 guntha
+F01542,2025,Belgaon,Local,Y,64 kg,4.45 acre
+F01543,2025,dhanpur,Improved,N,85 kg,2.325 acre
+F01544,2025,Madhupur,Improved,Y,61 kg,1.525 acre
+F01545,2025, Jamunali,Improved,Y,52 kg,2.15 acre
+F01546,2025, Belgaon,Improved,Y,35 kg,1.325 acre
+F01547,2025,harishpur,Improved,Y,57 kg,1.7 acre
+F01548,2025,Jamunali,Local,Y,78 kg,52 guntha
+F01549,2025,UTTARPADA,Improved,N,79 kg,124 guntha
+F01550,2025,Lakhanpur,Improved,Y,75 kg,1.875 acre
+F01551,2025,Garhpada,Local,N,30 kg,3.4 acre
+F01552,2025,Sonepur,Local,N,48 kg,4.275 acre
+F01553,2025,Sonepur,Local,N,51 kg,1.1 acre
+F01554,2025,GARHPADA,Improved,N,41 kg,3.675 acre
+F01555,2025,Garhpada,Local,Y,83 kg,1.325 acre
+F01556,2025,Dhanpur,Improved,N,40 kg,79 guntha
+F01557,2025, Uttarpada,Local,Y,101 kg,2.9 acre
+F01558,2025,Nuagaon,Local,Y,48 kg,1.025 acre
+F01559,2025,Kalyanpur,Improved,Y,86 kg,3.425 acre
+F01560,2025,RAMPUR,Local,Y,52 kg,4.25 acre
+F01561,2025,Amrapur,Local,Y,91 kg,1.1 acre
+F01562,2025,Lakhanpur,Local,N,50 kg,2.8 acre
+F01563,2025, Rampur,Local,Y,78 kg,38 guntha
+F01564,2025,Amrapur,Improved,N,51 kg,1.6 acre
+F01565,2025,Amrapur,Local,N,96 kg,1.525 acre
+F01566,2025, Sonepur,Local,N,55 kg,127 guntha
+F01567,2025,DHANPUR,Local,N,98 kg,4 acre
+F01568,2025,Nuagaon,Local,N,39 kg,0 guntha
+F01569,2025, Jamunali,Improved,Y,97 kg,59 guntha
+F01570,2025,PALASA,Local,Y,54 kg,172 guntha
+F01571,2025,Dhanpur,Local,Y,83 kg,22 guntha
+F01572,2025,amrapur,Improved,N,50 kg,1 acre
+F01573,2025,palasa,Improved,N,94 kg,1.25 acre
+F01574,2025, Amrapur,Local,N,60 kg,1.75 acre
+F01575,2025, Chandpur,Improved,N,107 kg,42 guntha
+F01576,2025,palasa,Improved,Y,64 kg,1.325 acre
+F01577,2025,Kalyanpur,Improved,Y,29 kg,1.025 acre
+F01578,2025,KALYANPUR,Improved,Y,108 kg,1.475 acre
+F01579,2025,Dhanpur,Local,N,122 kg,2.275 acre
+F01580,2025,madhupur,Improved,Y,74 kg,0.675 acre
+F01581,2025,Harishpur,Improved,Y,65 kg,2.75 acre
+F01582,2025,NUAGAON,Local,Y,20 kg,2.75 acre
+F01583,2025,AMRAPUR,Improved,N,75 kg,4.2 acre
+F01584,2025,Harishpur,Improved,N,34 kg,2.75 acre
+F01585,2025, Amrapur,Local,Y,83 kg,66 guntha
+F01586,2025,GARHPADA,Local,N,57 kg,35 guntha
+F01587,2025,lakhanpur,Local,N,62 kg,1.85 acre
+F01588,2025,LAKHANPUR,Local,N,87 kg,55 guntha
+F01589,2025,Rampur,Local,Y,61 kg,26 guntha
+F01590,2025, Amrapur,Local,Y,91 kg,4.45 acre
+F01591,2025,MADHUPUR,Improved,Y,61 kg,49 guntha
+F01592,2025, Chandpur,Local,Y,63 kg,0.95 acre
+F01593,2025,lakhanpur,Improved,N,49 kg,36 guntha
+F01594,2025,Jamunali,Local,Y,81 kg,4.15 acre
+F01595,2025, Amrapur,Improved,Y,61 kg,138 guntha
+F01596,2025,nuagaon,Local,N,65 kg,86 guntha
+F01597,2025,Uttarpada,Local,Y,67 kg,121 guntha
+F01598,2025,tarapur,Local,Y,59 kg,2.8 acre
+F01599,2025,Harishpur,Local,Y,53 kg,4.175 acre
+F01600,2025,Uttarpada,Local,N,104 kg,4.025 acre
+F01601,2025, Nuagaon,Improved,N,89 kg,89 guntha
+F01602,2025,belgaon,Local,N,74 kg,45 guntha
+F01603,2025,Uttarpada,Improved,N,102 kg,1.325 acre
+F01604,2025,Garhpada,Improved,Y,127 kg,77 guntha
+F01605,2025, Amrapur,Local,N,64 kg,1.3 acre
+F01606,2025,lakhanpur,Improved,Y,12 kg,1.3 acre
+F01607,2025,Amrapur,Improved,N,80 kg,0.5 acre
+F01608,2025, Tarapur,Local,Y,97 kg,1.25 acre
+F01609,2025,NUAGAON,Local,Y,20 kg,2.625 acre
+F01610,2025,Palasa,Local,Y,26 kg,0.75 acre
+F01611,2025,Uttarpada,Improved,Y,94 kg,0.85 acre
+F01612,2025,BELGAON,Improved,Y,60 kg,169 guntha
+F01613,2025,KALYANPUR,Improved,Y,73 kg,1.175 acre
+F01614,2025,Amrapur,Local,N,75 kg,1.675 acre
+F01615,2025,Sonepur,Local,N,40 kg,-1.575 acre
+F01616,2025,dhanpur,Improved,Y,91 kg,0.4 acre
+F01617,2025, Kalyanpur,Improved,N,26 kg,42 guntha
+F01618,2025,AMRAPUR,Improved,N,50 kg,0.6 acre
+F01619,2025,Madhupur,Improved,Y,93 kg,43 guntha
+F01620,2025,Harishpur,Local,N,75 kg,1.425 acre
+F01621,2025,Uttarpada,Improved,N,88 kg,41 guntha
+F01622,2025,GARHPADA,Improved,Y,38 kg,4.425 acre
+F01623,2025,rampur,Local,N,46 kg,156 guntha
+F01624,2025, Chandpur,Local,Y,66 kg,1.2 acre
+F01625,2025,Garhpada,Local,N,85 kg,3.375 acre
+F01626,2025,PALASA,Local,Y,66 kg,48 guntha
+F01627,2025,Nuagaon,Local,N,43 kg,1.275 acre
+F01628,2025,Kalyanpur,Local,Y,40 kg,60 guntha
+F01629,2025,Madhupur,Improved,Y,63 kg,3.725 acre
+F01630,2025,SONEPUR,Local,N,20 kg,66 guntha
+F01631,2025,tarapur,Local,Y,31 kg,0.525 acre
+F01632,2025, Jamunali,Local,Y,48 kg,1.125 acre
+F01633,2025,SONEPUR,Improved,Y,13 kg,4.125 acre
+F01634,2025, Sonepur,Improved,Y,69 kg,4.125 acre
+F01635,2025,NUAGAON,Improved,Y,88 kg,66 guntha
+F01636,2025,KALYANPUR,Improved,N,62 kg,3.65 acre
+F01637,2025,kalyanpur,Improved,N,54 kg,0.625 acre
+F01638,2025,Nuagaon,Improved,N,54 kg,3.8 acre
+F01639,2025,NUAGAON,Local,Y,6 kg,26 guntha
+F01640,2025,Tarapur,Improved,N,56 kg,26 guntha
+F01641,2025,Chandpur,Local,Y,124 kg,0.625 acre
+F01642,2025,belgaon,Improved,Y,33 kg,27 guntha
+F01643,2025,Amrapur,Improved,N,27 kg,79 guntha
+F01644,2025,Palasa,Improved,N,80 kg,3.2 acre
+F01645,2025,PALASA,Local,N,65 kg,124 guntha
+F01646,2025, Amrapur,Local,N,91 kg,1.375 acre
+F01647,2025,Rampur,Improved,N,18 kg,78 guntha
+F01648,2025,rampur,Improved,Y,88 kg,1.65 acre
+F01649,2025, Garhpada,Improved,N,81 kg,1.7 acre
+F01650,2025, Amrapur,Improved,N,82 kg,1.65 acre
+F01651,2025,Nuagaon,Improved,N,61 kg,68 guntha
+F01652,2025, Tarapur,Improved,Y,57 kg,1.625 acre
+F01653,2025,Sonepur,Local,N,25 kg,20 guntha
+F01654,2025,Madhupur,Improved,Y,24 kg,1.425 acre
+F01655,2025,Kalyanpur,Improved,Y,58 kg,0.95 acre
+F01656,2025, Harishpur,Improved,Y,44 kg,63 guntha
+F01657,2025,nuagaon,Improved,Y,77 kg,25 guntha
+F01658,2025, Palasa,Improved,N,50 kg,178 guntha
+F01659,2025,harishpur,Improved,Y,55 kg,1.075 acre
+F01660,2025, Uttarpada,Local,Y,80 kg,113 guntha
+F01661,2025,Unlisted 99,Local,Y,15 kg,58 guntha
+F01662,2025,Tarapur,Local,Y,81 kg,47 guntha
+F01663,2025,Chandpur,Improved,N,45 kg,31 guntha
+F01664,2025,amrapur,Improved,N,66 kg,1.05 acre
+F01665,2025,TARAPUR,Local,N,18 kg,0 guntha
+F01666,2025,Harishpur,Improved,Y,20 kg,59 guntha
+F01667,2025,JAMUNALI,Improved,N,69 kg,31 guntha
+F01668,2025, Lakhanpur,Local,Y,74 kg,42 guntha
+F01669,2025,Kalyanpur,Local,N,79 kg,1.275 acre
+F01670,2025,madhupur,Local,Y,99 kg,0.95 acre
+F01671,2025,kalyanpur,Improved,Y,68 kg,66 guntha
+F01672,2025, Tarapur,Local,N,40 kg,161 guntha
+F01673,2025,jamunali,Local,N,70 kg,1.175 acre
+F01674,2025,jamunali,Improved,Y,59 kg,1.275 acre
+F01675,2025,Tarapur,Improved,Y,40 kg,0.675 acre
+F01676,2025,Harishpur,Improved,N,47 kg,1.975 acre
+F01677,2025,Unlisted 88,Improved,Y,71 kg,0.625 acre
+F01678,2025,Belgaon,Improved,Y,90 kg,1.325 acre
+F01679,2025,MADHUPUR,Local,Y,73 kg,66 guntha
+F01680,2025,Amrapur,Local,Y,14 kg,1.9 acre
+F01681,2025, Sonepur,Improved,Y,101 kg,3.125 acre
+F01682,2025,PALASA,Local,Y,61 kg,109 guntha
+F01683,2025,Jamunali,Improved,N,83 kg,56 guntha
+F01684,2025, Nuagaon,Local,Y,4 kg,165 guntha
+F01685,2025,Sonepur,Improved,Y,73 kg,72 guntha
+F01686,2025,Dhanpur,Local,Y,54 kg,31 guntha
+F01687,2025,TARAPUR,Improved,Y,85 kg,1.825 acre
+F01688,2025, Rampur,Improved,N,40 kg,73 guntha
+F01689,2025, Kalyanpur,Improved,Y,43 kg,1.975 acre
+F01690,2025,madhupur,Improved,Y,57 kg,1.325 acre
+F01691,2025,Unlisted 84,Local,N,75 kg,0.625 acre
+F01692,2025,Chandpur,Improved,Y,47 kg,3.375 acre
+F01693,2025,madhupur,Improved,N,51 kg,2.375 acre
+F01694,2025,Nuagaon,Improved,Y,87 kg,59 guntha
+F01695,2025,SONEPUR,Local,N,39 kg,0 guntha
+F01696,2025,Chandpur,Local,Y,37 kg,2.375 acre
+F01697,2025,Nuagaon,Improved,Y,49 kg,73 guntha
+F01698,2025,Lakhanpur,Local,N,74 kg,1.3 acre
+F01699,2025,dhanpur,Local,Y,56 kg,1.375 acre
+F01700,2025,Sonepur,Local,N,59 kg,179 guntha
+F01701,2025,Dhanpur,Local,N,49 kg,25 guntha
+F01702,2025,Sonepur,Improved,N,40 kg,2.9 acre
+F01703,2025,HARISHPUR,Improved,N,47 kg,61 guntha
+F01704,2025,rampur,Local,Y,44 kg,0.625 acre
+F01705,2025,Belgaon,Local,Y,70 kg,3.15 acre
+F01706,2025,PALASA,Improved,Y,65 kg,41 guntha
+F01707,2025,KALYANPUR,Improved,N,71 kg,177 guntha
+F01708,2025, Madhupur,Local,N,89 kg,1.1 acre
+F01709,2025, Palasa,Improved,Y,31 kg,81 guntha
+F01710,2025,Harishpur,Improved,Y,84 kg,20 guntha
+F01711,2025,BELGAON,Local,N,88 kg,22 guntha
+F01712,2025,Belgaon,Local,Y,33 kg,172 guntha
+F01713,2025,madhupur,Local,N,37 kg,2.825 acre
+F01714,2025,SONEPUR,Local,Y,77 kg,22 guntha
+F01715,2025, Rampur,Improved,N,46 kg,4.2 acre
+F01716,2025,UTTARPADA,Local,Y,66 kg,0.975 acre
+F01717,2025,dhanpur,Improved,N,65 kg,1.175 acre
+F01718,2025, Uttarpada,Improved,Y,41 kg,2 acre
+F01719,2025,Garhpada,Improved,N,48 kg,4.25 acre
+F01720,2025,Kalyanpur,Improved,Y,101 kg,55 guntha
+F01721,2025,Belgaon,Local,N,76 kg,72 guntha
+F01722,2025,Uttarpada,Local,Y,24 kg,1.1 acre
+F01723,2025, Palasa,Local,Y,75 kg,1.85 acre
+F01724,2025,palasa,Improved,N,15 kg,50 guntha
+F01725,2025, Chandpur,Local,Y,77 kg,0 guntha
+F01726,2025,Unlisted 89,Local,N,19 kg,153 guntha
+F01727,2025, Amrapur,Improved,Y,63 kg,50 guntha
+F01728,2025,nuagaon,Local,N,68 kg,2 acre
+F01729,2025,Lakhanpur,Local,N,45 kg,37 guntha
+F01730,2025, Tarapur,Local,N,63 kg,2.375 acre
+F01731,2025,amrapur,Local,N,68 kg,2.475 acre
+F01732,2025,Nuagaon,Improved,Y,75 kg,0.9 acre
+F01733,2025,Kalyanpur,Improved,N,88 kg,158 guntha
+F01734,2025,tarapur,Improved,N,43 kg,162 guntha
+F01735,2025, Harishpur,Local,N,60 kg,23 guntha
+F01736,2025, Garhpada,Improved,Y,85 kg,49 guntha
+F01736,2025,Garhpada,Improved,Y,85 kg,49 guntha
+F01737,2025,Belgaon,Improved,N,35 kg,36 guntha
+F01738,2025,garhpada,Local,Y,81 kg,3.675 acre
+F01739,2025,palasa,Improved,N,20 kg,102 guntha
+F01740,2025, Palasa,Improved,Y,51 kg,25 guntha
+F01741,2025,NUAGAON,Improved,Y,34 kg,51 guntha
+F01742,2025, Dhanpur,Local,N,55 kg,3.475 acre
+F01743,2025,Chandpur,Improved,Y,46 kg,2.125 acre
+F01744,2025, Uttarpada,Local,N,72 kg,3.65 acre
+F01745,2025,Harishpur,Improved,Y,83 kg,76 guntha
+F01746,2025, Palasa,Improved,Y,63 kg,65 guntha
+F01747,2025,MADHUPUR,Local,Y,74 kg,2.6 acre
+F01748,2025, Kalyanpur,Improved,N,51 kg,58 guntha
+F01749,2025,MADHUPUR,Local,N,71 kg,62 guntha
+F01750,2025, Belgaon,Local,N,58 kg,43 guntha
+F01751,2025,TARAPUR,Local,Y,49 kg,79 guntha
+F01752,2025,Belgaon,Improved,Y,86 kg,3.9 acre
+F01753,2025,HARISHPUR,Local,Y,74 kg,1.3 acre
+F01754,2025, Chandpur,Improved,Y,77 kg,179 guntha
+F01755,2025,Kalyanpur,Improved,Y,28 kg,1.875 acre
+F01756,2025,MADHUPUR,Improved,N,56 kg,161 guntha
+F01757,2025, Garhpada,Improved,N,59 kg,38 guntha
+F01758,2025,Uttarpada,Improved,N,72 kg,0.475 acre
+F01758,2025,uttarpada,Improved,N,72 kg,19 guntha
+F01759,2025,Uttarpada,Improved,N,83 kg,3.75 acre
+F01760,2025,madhupur,Improved,Y,24 kg,2.675 acre
+F01761,2025,PALASA,Local,N,20 kg,0.975 acre
+F01762,2025,RAMPUR,Local,N,65 kg,1.175 acre
+F01763,2025, Belgaon,Improved,N,66 kg,55 guntha
+F01764,2025,SONEPUR,Improved,Y,79 kg,1.5 acre
+F01765,2025, Tarapur,Improved,N,84 kg,4.275 acre
+F01766,2025,chandpur,Improved,N,99 kg,0.625 acre
+F01767,2025,LAKHANPUR,Local,N,100 kg,3.75 acre
+F01768,2025,AMRAPUR,Improved,N,53 kg,1.15 acre
+F01769,2025,madhupur,Local,N,119 kg,99 guntha
+F01770,2025,Uttarpada,Local,N,71 kg,152 guntha
+F01771,2025,UTTARPADA,Local,Y,43 kg,31 guntha
+F01772,2025,Kalyanpur,Improved,Y,51 kg,1.3 acre
+F01773,2025,lakhanpur,Local,N,65 kg,152 guntha
+F01774,2025,Kalyanpur,Improved,N,63 kg,68 guntha
+F01775,2025,Nuagaon,Local,N,57 kg,0.925 acre
+F01776,2025,Amrapur,Improved,Y,67 kg,-17 guntha
+F01777,2025, Garhpada,Improved,Y,86 kg,64 guntha
+F01778,2025, Uttarpada,Improved,Y,60 kg,120 guntha
+F01779,2025,chandpur,Improved,Y,54 kg,1.325 acre
+F01780,2025, Kalyanpur,Improved,Y,94 kg,156 guntha
+F01781,2025,Dhanpur,Local,Y,88 kg,2.125 acre
+F01782,2025, Tarapur,Improved,N,55 kg,56 guntha
+F01783,2025,Garhpada,Improved,Y,17 kg,69 guntha
+F01784,2025,GARHPADA,Improved,Y,50 kg,59 guntha
+F01785,2025, Kalyanpur,Improved,N,83 kg,48 guntha
+F01786,2025,BELGAON,Improved,N,41 kg,2.925 acre
+F01787,2025,CHANDPUR,Local,Y,40 kg,64 guntha
+F01788,2025,MADHUPUR,Local,N,93 kg,111 guntha
+F01789,2025,garhpada,Improved,N,72 kg,
+F01790,2025,Garhpada,Local,Y,62 kg,1.975 acre
+F01791,2025,JAMUNALI,Improved,Y,59 kg,32 guntha
+F01792,2025,Kalyanpur,Local,Y,55 kg,80 guntha
+F01793,2025, Jamunali,Improved,N,30 kg,77 guntha
+F01794,2025,NUAGAON,Local,Y,64 kg,22 guntha
+F01795,2025, Nuagaon,Improved,N,42 kg,2.025 acre
+F01796,2025,Rampur,Local,N,26 kg,176 guntha
+F01797,2025,kalyanpur,Local,Y,92 kg,62 guntha
+F01798,2025,Uttarpada,Improved,Y,57 kg,84 guntha
+F01799,2025,Garhpada,Improved,Y,69 kg,41 guntha
+F01800,2025,Chandpur,Improved,Y,57 kg,1.875 acre
+F01801,2025,Sonepur,Local,Y,78 kg,95 guntha
+F01802,2025,amrapur,Local,N,90 kg,1.325 acre
+F01803,2025,TARAPUR,Improved,N,28 kg,69 guntha
+F01804,2025,palasa,Local,Y,76 kg,53 guntha
+F01805,2025,AMRAPUR,Local,Y,67 kg,2.625 acre
+F01806,2025,Rampur,Local,N,92 kg,163 guntha
+F01807,2025,Uttarpada,Improved,N,50 kg,3.875 acre
+F01808,2025,Tarapur,Improved,N,99 kg,0.75 acre
+F01809,2025,DHANPUR,Local,N,97 kg,1.825 acre
+F01810,2025,lakhanpur,Improved,Y,105 kg,75 guntha
+F01811,2025,RAMPUR,Improved,Y,51 kg,174 guntha
+F01812,2025,NUAGAON,Improved,Y,58 kg,31 guntha
+F01813,2025,chandpur,Local,Y,52 kg,153 guntha
+F01814,2025,Tarapur,Improved,N,81 kg,0.95 acre
+F01815,2025,Chandpur,Improved,Y,75 kg,61 guntha
+F01816,2025,Harishpur,Local,Y,69 kg,2.375 acre
+F01817,2025,palasa,Local,N,62 kg,167 guntha
+F01818,2025,Uttarpada,Improved,N,43 kg,79 guntha
+F01819,2025,Garhpada,Local,N,79 kg,1.775 acre
+F01820,2025,Garhpada,Improved,N,91 kg,1.275 acre
+F01821,2025,Sonepur,Local,N,86 kg,2.475 acre
+F01822,2025,harishpur,Improved,Y,78 kg,168 guntha
+F01823,2025, Kalyanpur,Improved,Y,47 kg,0.7 acre
+F01824,2025, Uttarpada,Local,N,49 kg,1.3 acre
+F01825,2025,KALYANPUR,Local,N,66 kg,52 guntha
+F01826,2025,Amrapur,Improved,Y,20 kg,1.775 acre
+F01827,2025,TARAPUR,Improved,Y,22 kg,3.875 acre
+F01828,2025,LAKHANPUR,Local,Y,67 kg,54 guntha
+F01829,2025,NUAGAON,Local,Y,78 kg,0.775 acre
+F01830,2025,Harishpur,Improved,Y,76 kg,3.4 acre
+F01831,2025, Palasa,Improved,Y,83 kg,1.275 acre
+F01832,2025, Garhpada,Improved,N,47 kg,20 guntha
+F01833,2025,MADHUPUR,Improved,N,65 kg,0.8 acre
+F01834,2025,amrapur,Local,N,46 kg,18 guntha
+F01835,2025,Garhpada,Improved,Y,59 kg,4.225 acre
+F01836,2025,Rampur,Local,N,104 kg,109 guntha
+F01837,2025,rampur,Local,N,81 kg,136 guntha
+F01838,2025,dhanpur,Improved,Y,74 kg,3.725 acre
+F01839,2025,Unlisted 94,Improved,N,89 kg,1.35 acre
+F01840,2025, Sonepur,Local,Y,31 kg,4.1 acre
+F01841,2025,Rampur,Improved,N,32 kg,45 guntha
+F01842,2025,UTTARPADA,Improved,N,56 kg,1.25 acre
+F01843,2025,PALASA,Local,Y,73 kg,1.325 acre
+F01844,2025,Uttarpada,Improved,N,18 kg,1.55 acre
+F01845,2025,Rampur,Improved,Y,38 kg,4.25 acre
+F01845,2025,rampur,Improved,Y,38 kg,170 guntha
+F01846,2025,PALASA,Local,N,10 kg,4.15 acre
+F01847,2025,garhpada,Improved,N,37 kg,1.075 acre
+F01848,2025,NUAGAON,Local,Y,63 kg,2.175 acre
+F01849,2025,madhupur,Improved,N,78 kg,68 guntha
+F01850,2025,RAMPUR,Local,N,38 kg,59 guntha
+F01851,2025,Harishpur,Improved,Y,41 kg,2.975 acre
+F01852,2025,Unlisted 97,Improved,Y,62 kg,26 guntha
+F01853,2025,Sonepur,Local,Y,124 kg,79 guntha
+F01854,2025,Chandpur,Improved,N,85 kg,114 guntha
+F01855,2025,Sonepur,Local,N,114 kg,27 guntha
+F01856,2025,MADHUPUR,Local,N,61 kg,3.4 acre
+F01857,2025,KALYANPUR,Improved,Y,92 kg,136 guntha
+F01858,2025, Garhpada,Improved,Y,81 kg,3.35 acre
+F01859,2025,Palasa,Local,N,53 kg,107 guntha
+F01860,2025,sonepur,Improved,Y,96 kg,1.65 acre
+F01861,2025,GARHPADA,Improved,Y,58 kg,1.1 acre
+F01862,2025,Nuagaon,Improved,N,28 kg,55 guntha

@@ -1,0 +1,9 @@
+plot_id,season,village_code,seed_type,watered,fertiliser_kg,area_acre,harvest_qtl
+P1,2024,V1,Local,No,50,2.5,45
+P1,2024,V1,Local,No,50,2.5,45
+P2,2024,V9,Local,No,50,2.5,45
+P3,2024,V1,Local,No,50,,45
+P4,2024,V1,Local,No,50,0,45
+P5,2024,V1,Local,No,50,2,
+P6,2024,V1,Local,No,50,2,121
+P7,2023,V1,Local,No,50,2,120
