@@ -34,3 +34,7 @@ make test
 `make baseline` splits the plots by season and writes a simple yield rule and its error to `reports/yield/`.
 
 `make train` compares two linear regressions on the training plots and scores the better one once on the plots of 2025.
+
+## How to rebuild
+
+`make data baseline train` rebuilds every table and both charts from `data/raw/`. The plan is in `reports/harvest_plan.md`.

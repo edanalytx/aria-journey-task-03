@@ -23,3 +23,4 @@ baseline:         ## split by season and score a simple yield rule
 
 train:            ## compare two linear regressions and score the better one on 2025
 	$(PY) -m src.train_model
+	$(PY) -m src.harvest_plan
