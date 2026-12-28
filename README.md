@@ -32,3 +32,5 @@ make test
 | `yield_qtl` | Harvest divided by area | quintal per acre |
 
 `make baseline` splits the plots by season and writes a simple yield rule and its error to `reports/yield/`.
+
+`make train` compares two linear regressions on the training plots and scores the better one once on the plots of 2025.
