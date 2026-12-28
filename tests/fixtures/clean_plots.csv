@@ -1,0 +1,8 @@
+plot_id,season,seed_type,watered,yield_qtl,rain_mm
+A1,2023,Improved,Yes,20,1000
+A2,2023,Improved,Yes,22,1000
+A3,2024,Improved,Yes,24,1100
+A4,2024,Local,No,10,1100
+B1,2025,Improved,Yes,18,900
+B2,2025,Improved,Yes,23,900
+B3,2025,Local,No,11,900

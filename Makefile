@@ -2,7 +2,7 @@
 # Add your own targets below (for example: describe, split, baseline, train, test-once).
 PY ?= $(shell [ -x .venv/bin/python ] && echo .venv/bin/python || ([ -x .venv/Scripts/python.exe ] && echo .venv/Scripts/python.exe) || echo python3)
 
-.PHONY: setup doctor data test
+.PHONY: setup doctor data test baseline
 
 setup:            ## make a virtual environment and install the libraries
 	python3 -m venv .venv || python -m venv .venv
@@ -17,3 +17,6 @@ data:             ## clean the plots and add soil, rain and yield
 
 test:             ## run every test, the same way GitHub Actions does
 	$(PY) .ttrp/run_tests.py
+
+baseline:         ## split by season and score a simple yield rule
+	$(PY) -m src.yield_rule

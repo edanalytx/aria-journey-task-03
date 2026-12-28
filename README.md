@@ -30,3 +30,5 @@ make test
 | `soil` | Soil of the village, from `villages.csv` | Name |
 | `rain_mm` | Rain in that village in that season, from `rain.csv` | mm |
 | `yield_qtl` | Harvest divided by area | quintal per acre |
+
+`make baseline` splits the plots by season and writes a simple yield rule and its error to `reports/yield/`.
