@@ -2,6 +2,7 @@
 import json
 from pathlib import Path
 
+import numpy as np
 import pandas as pd
 
 RAW = Path('data/raw')
@@ -11,12 +12,11 @@ MAX_YIELD = 60
 
 
 def reasons(plots, villages):
-    reason = pd.Series('', index=plots.index)
+    """One reason for each plot. The first problem in this order counts: village, area, harvest."""
     area, harvest = plots['area_acre'], plots['harvest_qtl']
-    reason[~((harvest > 0) & (harvest <= MAX_YIELD * area))] = 'bad_harvest'
-    reason[~(area > 0)] = 'bad_area'
-    reason[~plots['village_code'].isin(villages['village_code'])] = 'unknown_village'
-    return reason
+    problems = [~plots['village_code'].isin(villages['village_code']), ~(area > 0),
+                ~((harvest > 0) & (harvest <= MAX_YIELD * area))]
+    return pd.Series(np.select(problems, ['unknown_village', 'bad_area', 'bad_harvest'], default=''), index=plots.index)
 
 
 def build(plots, villages, rain):

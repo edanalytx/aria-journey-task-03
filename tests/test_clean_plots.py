@@ -1,4 +1,4 @@
-"""One test for each point, on 8 plots worked out by hand."""
+"""One test for each point, on 9 plots worked out by hand."""
 from pathlib import Path
 
 import pandas as pd
@@ -15,7 +15,8 @@ def test_ac1_a_repeat_is_kept_once():
 
 def test_ac2_bad_plots_have_a_reason():
     assert REJECTED.set_index('plot_id')['reason'].to_dict() == {
-        'P2': 'unknown_village', 'P3': 'bad_area', 'P4': 'bad_area', 'P5': 'bad_harvest', 'P6': 'bad_harvest'}
+        'P2': 'unknown_village', 'P3': 'bad_area', 'P4': 'bad_area', 'P5': 'bad_harvest', 'P6': 'bad_harvest',
+        'P8': 'unknown_village'}       # also has no area: the first problem counts
 
 
 def test_ac3_yield_and_rain_of_the_right_season():
@@ -28,4 +29,5 @@ def test_ac3_exactly_60_per_acre_is_kept():
 
 
 def test_ac4_the_counts_add_up():
-    assert COUNTS['plots_read'] == COUNTS['repeats_removed'] + COUNTS['rejected'] + COUNTS['kept'] == 8
+    assert COUNTS['plots_read'] == COUNTS['repeats_removed'] + COUNTS['rejected'] + COUNTS['kept'] == 9
+    assert COUNTS['kept'] == len(CLEAN) and COUNTS['rejected'] == len(REJECTED)
